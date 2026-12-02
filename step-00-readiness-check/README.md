@@ -321,6 +321,7 @@ Step 00 isn't graded and has no form entry. Before you start Step 01, make sure 
 - [ ] Your fork exists and is cloned to your computer with GitHub Desktop
 - [ ] Your Claude project has your folder, your fork, and instructions that say never to commit or push
 - [ ] You passed all seven checks, or read the pages for the ones you didn't and passed them on a second try
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] `step-00-readiness-check/NOTES.md` is committed, tagged `step-00-done` and pushed to your fork
 
 ---

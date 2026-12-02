@@ -148,6 +148,7 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 - [ ] **Checked:** every amount and every reminder stage checked by you against the ledger figures and policy 5.1
 - [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/), the discussion questions, and what step 6 showed about memory
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-05-done` and pushed
 
 ## References

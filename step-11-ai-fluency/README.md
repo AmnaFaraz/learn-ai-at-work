@@ -135,6 +135,7 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 - [ ] **Checked:** three reminder stages worked out by you against policy 5.1, and the plan's date before the run's in your history
 - [ ] `NOTES.md`: how you sorted the three jobs, the Description test, and how the apps compared
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-11-done` and pushed
 
 ## References

@@ -159,6 +159,7 @@ Do this last, after the ChatGPT run and your `NOTES.md`. Every step ends this wa
 - [ ] **Checked:** the total, the row count and five matches worked out by you, and every "needs a person" reviewed against policy section 8
 - [ ] `NOTES.md`: the model you chose and why, how the two apps compared, and what Rosa would still need to check every Monday
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed in GitHub Desktop, tagged `step-01-done` and pushed
 
 ## References

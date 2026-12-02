@@ -131,6 +131,7 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 - [ ] **Checked:** every product claim in the briefing opened at its source and dated, and every rung checked against the Preface
 - [ ] `NOTES.md`: your route through the book, the exams you plan to take, and one way to earn
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-08-done` and pushed
 
 ## References

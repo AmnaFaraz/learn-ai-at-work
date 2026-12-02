@@ -146,6 +146,7 @@ Do this last, after the ChatGPT part and your defence. Every step ends this way:
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
 - [ ] **Defence:** a link to your recorded project defence, ready for the form
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-20-done` and pushed
 
 ## References

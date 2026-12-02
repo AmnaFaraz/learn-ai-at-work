@@ -74,7 +74,7 @@ Each step is graded out of 10 and passes at 7. The grader reviews your fork at t
 | Makes what the step asks | 2 | Everything in the step's **What you will make** and **Submission checklist** is in `work/` |
 | Fit for its reader | 1 | Clear, in the right form, and something Copperleaf's manager could use as it is |
 | Checked and governed | 2 | Numbers and claims traced to their sources, the checks done before the work was kept (from step 18, written before the run), no real data, and the worker kept inside its limits |
-| NOTES.md | 1 | A short explanation, in your own words, of what you made, what you checked and what you changed, and how many hours the step took you |
+| NOTES.md | 1 | A short explanation, in your own words, of what you made, what you checked and what you changed, and how many hours the step took you, plus the three [reflection](docs/take-charge-of-your-own-learning.md#after-each-step-reflect) lines: what you learned, what was hard and how you got past it, and what you will learn next on your own |
 
 **Project defence (steps 7, 16, 20, 23 and 24):** pass or fail. A step that needs one doesn't pass without it.
 

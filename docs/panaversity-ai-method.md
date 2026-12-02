@@ -225,7 +225,7 @@ Then ask a second AI to review it: open the same folder in Codex and tell it to 
 - [ ] From step 2 on, a second AI reviewed the work without Claude's grades, and Claude weighed its findings.
 - [ ] Any Word or slide file is made, opened and saved in `work/` beside its source.
 - [ ] You read the whole diff, committed it by hand, tagged `step-NN-done` and pushed it to your fork.
-- [ ] What this step taught you is in `NOTES.md`, ready for the next one.
+- [ ] Your three reflection lines are in `NOTES.md`: what you learned, what was hard and how you got past it, and what you will learn next on your own ([how](take-charge-of-your-own-learning.md#after-each-step-reflect)).
 
 ## References
 

@@ -136,6 +136,7 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 - [ ] **Checked:** every figure and policy claim in the summary traced to its source by you
 - [ ] `NOTES.md`: your answers to the case's [questions for discussion](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/questions-for-discussion/), and one thing each reviewer (Claude, ChatGPT, you) caught that the others didn't
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-04-done` and pushed
 
 ## References

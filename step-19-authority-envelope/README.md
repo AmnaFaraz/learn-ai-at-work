@@ -146,6 +146,7 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 - [ ] `NOTES.md`: what really changed in the setup (written rules versus enforced settings), and how the apps compared
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-19-done` and pushed
 
 ## References

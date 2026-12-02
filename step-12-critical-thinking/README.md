@@ -165,6 +165,7 @@ Do this last, after the ChatGPT part. Every step ends this way: you, not the AI,
 - [ ] **Checked:** every figure in the note traced to `figures.csv` or `customers.csv` by you, and every policy section opened
 - [ ] `NOTES.md`: the framing test, and your Basic Concepts sample exam score by domain
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-12-done` and pushed
 
 ## References

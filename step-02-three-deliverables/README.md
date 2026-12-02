@@ -174,6 +174,7 @@ Do this last, after the ChatGPT run and your notes. Every step ends this way: yo
 - [ ] `NOTES.md`: how the apps compared, and where each saved its files
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] Optional: `work/dashboard-note.md`
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-02-done` and pushed
 
 ## References

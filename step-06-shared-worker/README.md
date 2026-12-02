@@ -164,6 +164,7 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 - [ ] **Checked:** every send path tested before and after the rule, and the skill's steps checked against policy section 5
 - [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/final-assessment-find-the-gap/) and the discussion questions
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-06-done` and pushed
 
 ## References

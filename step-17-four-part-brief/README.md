@@ -157,6 +157,7 @@ Do this last, after the ChatGPT part and your notes. Every step ends this way: y
 - [ ] `NOTES.md`: how the apps compared, and what Ben would need besides the brief
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] `NOTES.md`: one prompt you changed before pasting it, and why
+- [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] Committed, tagged `step-17-done` and pushed
 
 ## References
