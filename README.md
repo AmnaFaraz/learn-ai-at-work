@@ -19,7 +19,7 @@ This bootcamp is for **knowledge workers**: people whose work is information, su
 It is the hands-on companion to the book [The AI Agent Factory](https://agentfactory.panaversity.org/), from its first page to the end of Part II. That is everything you need for your first certification, **PCAO-F** (Panaversity Certified Associate: Foundations), and it prepares you for **CCAO-F** (Claude Certified Associate: Foundations), Anthropic's certification for professionals who use Claude at work.
 
 > [!TIP]
-> **💰 On a budget?** Read our short guide **[Affordable AI for Knowledge Work](docs/affordable-ai.md)** first: what you can do for free, what is worth paying for, and how to avoid surprise charges. See also [What it costs](#what-it-costs-two-routes).
+> **💰 On a budget?** Read our short guide **[Affordable AI for Knowledge Work](docs/affordable-ai.md)** first: what you can do for free, what is worth paying for, and how to avoid surprise charges. On the free route, follow **[The Quratulain Zero-Cost AI Workflow](docs/quratulain-zero-cost-ai-workflow.md)**, the habits that took the first learner through a Panaversity bootcamp for $0. See also [What it costs](#what-it-costs-two-routes).
 
 **Start today:** (1) do [your first 15 minutes with AI](#start-here-your-first-15-minutes-with-ai) below; (2) follow [Step 00](step-00-readiness-check/) to make your own copy of the bootcamp (your fork) and set up the apps; (3) begin Step 01. Your work stays in your fork: never open a pull request to this repository.
 

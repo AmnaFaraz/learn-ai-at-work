@@ -42,7 +42,7 @@ The Panaversity AI Method (book: How the Panaversity team works): define the pro
 ├── LICENSE                   # MIT
 ├── .gitignore
 ├── assets/                   # hero and diagrams: assets/src/*.svg rendered at 2x to light and dark PNGs
-├── docs/                     # learner guides: affordable-ai.md, panaversity-ai-method.md (the five-step method mapped to the bootcamp, linked from the README, Step 00 Part A and every step's `## Do it with Claude`), desired-outcomes.md (the four shared outcomes and this program's stage), take-charge-of-your-own-learning.md (how to be a self-directed learner, linked from the README, the method page and every step's Reflection item), ccao-f-skills-map.md (21 skills → step, evidence, assessment)
+├── docs/                     # learner guides: affordable-ai.md, quratulain-zero-cost-ai-workflow.md (the Quratulain Zero-Cost AI Workflow, how to do the free route well, the same in all four programs apart from its last section, "In this bootcamp" or "In this academy"; change them together), panaversity-ai-method.md (the five-step method mapped to the bootcamp, linked from the README, Step 00 Part A and every step's `## Do it with Claude`), desired-outcomes.md (the four shared outcomes and this program's stage), take-charge-of-your-own-learning.md (how to be a self-directed learner, linked from the README, the method page and every step's Reflection item), ccao-f-skills-map.md (21 skills → step, evidence, assessment)
 ├── copperleaf/               # the client's fictional files: customers, invoices, payments, credit policy, emails, archive
 └── step-NN-<name>/
     ├── README.md             # bootcamp-owned: plan, prompts, checklist
