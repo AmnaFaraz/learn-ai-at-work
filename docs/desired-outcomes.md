@@ -13,8 +13,8 @@ Everyone who finishes the book and a Panaversity program should be:
 
 ## How this bootcamp builds each one
 
-1. **A self-directed learner.** No step gives you its answer: you do the work, check it and commit it yourself. The prompts fade as you go, from following given prompts (steps 1 to 12) to writing your own (step 24). Every step ends with three reflection lines in `NOTES.md` ([Take charge of your own learning](take-charge-of-your-own-learning.md)).
-2. **A confident AI-native professional.** You hand Claude and ChatGPT whole jobs for Copperleaf, trace every number and claim to where it came from, and explain your work in your own words in five project defences.
+1. **A self-directed learner.** No step gives you its answer: you do the work, check it and commit it yourself. The prompts fade as you go, from following given prompts (steps 1 to 12) to writing your own (steps 24 to 27). Every step ends with three reflection lines in `NOTES.md` ([Take charge of your own learning](take-charge-of-your-own-learning.md)).
+2. **A confident AI-native professional.** You hand Claude whole jobs for Copperleaf, trace every number and claim to where it came from, and explain your work in your own words in five project defences.
 3. **A builder who contributes.** Every step ends with a deliverable a real finance team could use: a sheet, a memo, a brief, a contract. You improve it with the Dr. Gilsdorf method until it reaches 9.5, and the capstone is a complete delegated job.
 4. **A responsible steward of AI.** You write the review contract before a job runs (step 18), set the limits on what the AI may do (step 19), govern recurring work (step 22) and diagnose a run that went wrong (step 23). Your submissions never contain real people's data.
 

@@ -130,7 +130,7 @@ These are steps 4 and 5 of the [Panaversity AI Method](panaversity-ai-method.md)
 
 1. A failed check means the step isn't done, whatever any grade says.
 2. Ask the AI to grade the work out of 10 with evidence and improve it in rounds toward 9.5 (the [end-of-step prompt](panaversity-ai-method.md#a-prompt-for-anything-you-write)). Expect more rounds on a free model.
-3. At milestones, get a second AI's review, using the other app: if you did the work in Claude, ChatGPT's free plan, or the reverse.
+3. At milestones, get a second AI's review: ChatGPT's free plan if you have it, or else a fresh Claude chat that has never seen the work.
 4. Do the milestone work your bootcamp requires, and end `NOTES.md` with your three [reflection](take-charge-of-your-own-learning.md#after-each-step-reflect) lines.
 5. Read the diff in GitHub Desktop, then commit, tag and push it yourself.
 
@@ -237,9 +237,9 @@ What, why, and what I did instead.
 
 **Do by hand what a paid plan automates, and label it.** Scheduled and triggered work, connectors and skills are *simulated* on the free route: you run the same instruction by hand and label it **simulated**. That is this workflow's fifth habit, and the bootcamp's grading already expects it. Presenting a simulated run as a live one fails the step.
 
-**The second app.** Repeat the job in the other app on its free plan, or write a transfer plan marked *planned, not tested* if you have only one.
+**The second app.** Optional. We recommend doing all the work in Claude; repeating a job in ChatGPT's free plan is extra practice and earns no extra points.
 
-**Milestones.** At steps 7, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get the other app's review as part of the Dr. Gilsdorf method.
+**Milestones.** At steps 7, 16, 20, 23 and 24, record the project defence ([SUBMITTING.md](../SUBMITTING.md)), and get a second AI's review (ChatGPT, or a fresh Claude chat) as part of the Dr. Gilsdorf method.
 
 ---
 

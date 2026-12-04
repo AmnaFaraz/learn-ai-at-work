@@ -96,7 +96,7 @@ A good setup gives Claude everything it needs and gives you a record of every ch
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/how-we-work-dark.png">
-  <img src="../assets/how-we-work-light.png" alt="Your fork on GitHub is cloned to a folder on your computer with GitHub Desktop. A Claude thread does each step in that folder and saves its work. You read every change in GitHub Desktop, then commit, tag and push it to your fork, and submit. ChatGPT repeats the same job from attached files. The AI never commits or pushes." width="100%">
+  <img src="../assets/how-we-work-light.png" alt="Your fork on GitHub is cloned to a folder on your computer with GitHub Desktop. A Claude thread does each step in that folder and saves its work. You read every change in GitHub Desktop, then commit, tag and push it to your fork, and submit. Optionally, ChatGPT repeats the same job from attached files. The AI never commits or pushes." width="100%">
 </picture>
 
 You set it up once, in [Step 00](../step-00-readiness-check/README.md), Part A, following [How we work](../README.md#how-we-work-local-first-human-in-the-loop):
@@ -106,7 +106,7 @@ You set it up once, in [Step 00](../step-00-readiness-check/README.md), Part A, 
 3. **Create a Claude project** and add both the folder and your GitHub fork to it. The fork lets a cloud session run a long job while your computer is off.
 4. **Tell Claude never to commit or push,** in the project's instructions. Claude may read Copperleaf's files and save what it makes into the step's `work/` folder.
 5. **Work in threads,** one new thread for each step.
-6. **Repeat the job in ChatGPT** where the step asks. ChatGPT doesn't work on your folder, so you attach the files and save its result into `work/` yourself.
+6. **Optional: repeat the job in ChatGPT.** We recommend doing all the work in Claude. If you want practice in a second app, ChatGPT doesn't work on your folder, so you attach the files and save its result into `work/` yourself.
 
 **The method outlasts the tools.** These are the tools we use as of November 2026. If one changes, keep the role and swap the tool.
 
@@ -117,7 +117,7 @@ You set it up once, in [Step 00](../step-00-readiness-check/README.md), Part A, 
 | Version control and shared copy | Git and GitHub |
 | Your review and commits | GitHub Desktop |
 | Your own reading and editing | VS Code, or any text editor |
-| Independent AI reviewer | ChatGPT: Codex on the same folder, or ChatGPT on the web with a zip |
+| Independent AI reviewer | ChatGPT: Codex on the same folder, or ChatGPT on the web with a zip. Without ChatGPT, a fresh Claude chat that has never seen the work |
 
 **Keep your work in text formats.** While the work takes shape, keep it as Markdown for writing and CSV for tables. Then every change shows line by line in GitHub Desktop, and the history shows what changed and when. Turn the work into Word or PowerPoint only at the end, if a reader needs it, and keep the Markdown as the source: edit it and export again, never the Word file.
 
@@ -160,7 +160,7 @@ A first draft is rarely the best one, and many small rounds of improvement are t
 
 1. **Claude runs the checks and grades the work out of 10** in each area, with the best model your plan offers. Every grade cites its evidence, such as the file and row a figure came from.
 2. **Claude improves it until each area reaches 9.5 and every check passes.** It improves a little, checks and grades again, and repeats. A grade goes up only when the work changed or new evidence came in.
-3. **A different AI reviews it independently,** ChatGPT first. The best way is to open the same folder in **Codex**, OpenAI's agent app, and tell it to review only and change no files: it then reads the brief, the checks, Copperleaf's files and the work exactly as they are. If you can't use Codex, ask Claude to make a zip of those files and give the zip to ChatGPT on the web. Either way, don't show it Claude's grades, so it judges the work for itself. Ask for findings, each with the problem, its evidence, how serious it is and a fix.
+3. **A different AI reviews it independently,** ChatGPT first. The best way is to open the same folder in **Codex**, OpenAI's agent app, and tell it to review only and change no files: it then reads the brief, the checks, Copperleaf's files and the work exactly as they are. If you can't use Codex, ask Claude to make a zip of those files and give the zip to ChatGPT on the web. If you work only in Claude, use a fresh incognito Claude chat with the same files instead: a different AI notices more, but a fresh chat is still independent of the one that did the work. Either way, don't show it Claude's grades, so it judges the work for itself. Ask for findings, each with the problem, its evidence, how serious it is and a fix.
 4. **Paste the review back into Claude,** which weighs each finding, fixes the ones that hold up, and says why it rejected any others.
 5. **Claude runs every check again on the final version,** because a fix can break something that was right before. Only then does the work go to Step 5.
 
@@ -195,7 +195,7 @@ Here is [step 1](../step-01-first-whole-job/README.md), the first whole job, thr
 | **1. Define** | Read Copperleaf's ask: Rosa spends every Monday matching payments to invoices. Done when every payment is matched or listed, and a one-page summary tells Rosa what to do. |
 | **2. Set up** | Already done in Step 00. You start a new thread for step 1 in your Claude project. |
 | **3. Brief** | You read and paste the brief in instruction 6: it names the outcome (a matches file and a one-page summary), Copperleaf's payment, invoice and customer files, the credit policy as the source that wins, and where to save the result. |
-| **4. Improve** | You repeat the job in ChatGPT and compare the two results payment by payment: a second AI's independent view. From step 2 on, you add the full grading rounds. |
+| **4. Improve** | If a check fails, you tell Claude exactly what is wrong and ask it to fix only that (instruction 10). Repeating the job in ChatGPT and comparing the results payment by payment is an optional second view. From step 2 on, you add the full grading rounds. |
 | **5. Check and commit** | You run **Check it** yourself: every payment there once, the total added up by you, five matches spot-checked. Then you read the diff, commit, tag `step-01-done` and push to your fork. |
 
 ## Rules that never change
@@ -214,7 +214,7 @@ Paste this into the step's thread when a deliverable is ready, before you commit
 Before I keep this, check every figure and fact in it against Copperleaf's files and list any that don't match. Then grade it out of 10 in three areas: accuracy, quality, and how easy it is for the reader to understand. Give the evidence for each grade. A wrong figure counts for more than any grade. Improve it in small rounds until every check passes and each area reaches 9.5, for at most three rounds, and then list anything still open and anything you couldn't check. Never commit or push.
 ```
 
-Then ask a second AI to review it: open the same folder in Codex and tell it to review only, or, if you can't, ask Claude for a zip of the work and its sources and give it to ChatGPT on the web. Ask it to review and grade the same three areas, with specific fixes and evidence. Don't show it Claude's grades. Paste its review back into the thread and ask Claude to weigh each point, fix what is right, and check the facts again.
+Then ask a second AI to review it: open the same folder in Codex and tell it to review only, or, if you can't, ask Claude for a zip of the work and its sources and give it to ChatGPT on the web. Without ChatGPT, attach the same files to a fresh incognito Claude chat. Ask it to review and grade the same three areas, with specific fixes and evidence. Don't show it Claude's grades. Paste its review back into the thread and ask Claude to weigh each point, fix what is right, and check the facts again.
 
 ## Checklist before you tag a step
 
