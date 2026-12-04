@@ -389,7 +389,7 @@ When you finish this bootcamp and pass PCAO-F, you have a choice:
 
   Instructions, permissions and checks (Step 03) are the same idea one level down: there, you enforce the permissions in code.
 
-  Prepare with chapters 12 to 15 of the book, then take Part I's own [Step 00 readiness check](https://github.com/panaversity/learn-mcp/tree/main/step-00-readiness-check), which tests each of these and tells you what to read for any gap. After Part I comes **Build and Sell Self Improving AI Workers: The CCDV-F Bootcamp Part II**, which is under development.
+  Prepare with chapters 12 to 15 of the book, then take Part I's own [Step 00 readiness check](https://github.com/panaversity/learn-mcp/tree/main/step-00-readiness-check), which tests each of these and tells you what to read for any gap. After Part I comes [Build and Sell Self Improving AI Workers: The CCDV-F Bootcamp Part II](https://github.com/panaversity/learn-self-improving-workers), which builds a self-improving AI Worker and prepares you for CCDV-F.
 
 **Don't just study AI. Put AI to work.**
 
