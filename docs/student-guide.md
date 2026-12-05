@@ -2,11 +2,20 @@
 
 This guide is for students who take the bootcamp [Put AI Workers to Work](../README.md) in a class with an instructor. It explains how the bootcamp and the classes work, then lists all 13 classes: what you will be able to do, what you make, what happens in class and at home, and what to read before the next class. You learn by doing: in every class you hand Claude real work for Copperleaf Supply, the bootcamp's client, and check what comes back.
 
+## What these classes are really for
+
+> [!IMPORTANT]
+> **This class's greatest achievement: preparation for the CCAO-F certification is a consequence of developing professional competence, rather than a substitute for it.**
+
+Many AI courses teach people how to prompt. This bootcamp teaches you how to **delegate, manage, verify and govern** AI-enabled work: hand an AI a whole job, check what comes back against the facts, keep it inside its limits, and sign only what you have checked. That is a far more valuable skill over a working life than any prompt, and it is exactly what the exam's scenarios test.
+
+The exam practice is still extensive. Every step from 1 to 27 ends with **ten scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 270 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
+
 ## Start here
 
 You don't need to read this whole guide now. Do these five things, and come back to the guide one class at a time.
 
-1. **Before class 1:** work through the checklist in [What you need](#what-you-need): a laptop you can install apps on, an email address you can open, and a decision about Claude Pro.
+1. **Before class 1:** work through the checklist in [What you need](#what-you-need): a laptop you can install apps on, an email address you can open, and a decision about Claude Pro. Without Pro, read [The free route, step by step](#the-free-route-step-by-step).
 2. **Read [How every class works](#how-every-class-works)**, the one page that explains the rhythm of every class.
 3. **Find your next class** in the contents below and read only that class: what you will be able to do, what you make, and what happens in class and at home.
 4. **Before each class, do its reading.** It is listed at the end of the class before it. If you are short of time, read the lesson marked **If you read only one** first.
@@ -105,7 +114,7 @@ The top row is set up once, in class 1. The bottom row repeats for every step, a
 
 1. **Fork the bootcamp.** Signed in to GitHub, open [panaversity/learn-ai-at-work](https://github.com/panaversity/learn-ai-at-work), click **Fork**, keep your own account as the owner and the name `learn-ai-at-work`, and click **Create fork**. You now have your own copy on GitHub.
 2. **Clone your fork to your computer.** In GitHub Desktop, choose **File → Clone Repository**, pick `<your-username>/learn-ai-at-work` (yours, not panaversity's), save it in your Documents folder, and click **Clone**. If asked how you'll use the fork, choose **For my own purposes**.
-3. **Create a Claude project on that folder.** In Claude Desktop, create a project called `learn-ai-at-work`, add your local folder and your GitHub fork to it, and paste the project instructions from Step 00, which begin: *Never commit or push: I review, commit and push in GitHub Desktop.* (This needs Claude Pro; on a free account, attach files to an ordinary chat instead.)
+3. **Create a Claude project on that folder.** In Claude Desktop, create a project called `learn-ai-at-work`, add your local folder and your GitHub fork to it, and paste the project instructions from Step 00, which include the rule *Never commit or push: I review, commit and push in GitHub Desktop.* (This needs Claude Pro; on a free account, attach files to an ordinary chat instead.)
 
 **Then, for every step:**
 
@@ -164,19 +173,59 @@ Class 11 carries the most work. Class 1 has the least, but the most new things f
 
 You can use a free Claude account. The $20 a month Claude Pro plan is needed only where a class says so, for features the free plan lacks: a project that works on your own folder, scheduled runs, skills, connectors and cloud sessions.
 
-Without Pro, Claude can't work in your folder, and that affects every class from class 2 on, not only the parts marked Pro. On a free account you attach the files each prompt names (or a zip) to an ordinary chat, then save what Claude makes into the step's `work/` folder yourself before you commit (Step 00, A9). Your instructor shows this once in class 1. Scheduled runs, skills, connectors and cloud sessions are marked **simulated** on this route.
+Without Pro, Claude can't work in your folder, and that affects every class from class 2 on, not only the parts marked Pro. Your instructor shows the free route once in class 1, and the next section explains it step by step.
 
-Both routes are graded against the same skills; what changes is the evidence. A simulated run shows you can design, run and check the work, but not that it really happened without you:
+### The free route, step by step
 
-| Skill | Evidence on Claude Pro | Evidence on a free account | What a free account can't show |
-| --- | --- | --- | --- |
-| Work done in your folder | The project thread and the files it saved | Files attached to a chat, results saved by hand | Nothing that is graded |
-| Limits and permissions (classes 3, 10) | The project's settings, narrowed and tested | The ordinary chat's settings, narrowed and tested | That a project-level lock holds |
-| Work that runs without you (classes 3, 4, 7, 11) | The run history of a scheduled or triggered task | The same instruction run by hand at the time, marked **simulated** | That it fired on time with nobody there |
-| Skills (class 4) | The skill added, tested and approved | The skill's steps pasted into a chat, marked **simulated** | That the team's shared skill loads by itself |
-| Approved knowledge and connectors (class 10) | A project with only approved knowledge, and a connector | One zip of the approved concepts attached to a fresh chat | Live access to a workplace data source |
+This section explains exactly how to do the bootcamp on a free Claude account, and how to **simulate** a Pro feature you don't have. Simulating means doing the same job by hand, at the time the feature would have done it, and saying honestly that you did. You learn the same skills; only the evidence is weaker, because a simulation can't prove the job really ran without you.
 
-A simulated feature costs at most 1 point in a step, so every step can still be passed on the free route. Presenting a simulated run as a live one fails the step.
+**1. Set up once, in class 1.** Follow Step 00 as everyone else does, but skip A7 (the Claude project) and do A9 instead ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). You still fork, clone and use GitHub Desktop: only the Claude part changes. In Step 00's results table, write "free route, no project" for check 7, and write "Route: free" at the top of `NOTES.md`.
+
+**2. In every step, work in an ordinary chat.** Claude can't open your folder on a free account, so you carry the files to it and carry its work back:
+
+1. Open Claude and start a **new chat** for each step. Rename it to the step, for example *Step 05*, so you can find it again.
+2. Paste the **project instructions** from Step 00 (A7) as your first message, so the chat follows the same rules a project would. Leave out their first two sentences, which are about your folder, and start from *Never commit or push: I review, commit and push in GitHub Desktop.*
+3. **Attach the files the prompt names.** Drag them from your folder (Finder on a Mac, File Explorer on Windows) into the chat. Attach only what the prompt names; if a prompt names a whole folder, zip it first (right-click the folder, then **Compress** on a Mac or **Send to → Compressed (zipped) folder** on Windows).
+4. **Paste the step's prompt.** Where a prompt says "save it in `work/`", Claude will show the file in the chat instead.
+5. **Bring the work back.** Download each file Claude makes (its download button) and move it into the step's `work/` folder with the exact name the step asks for. If Claude answers in text, copy it into a plain-text file: TextEdit on a Mac (**Format → Make Plain Text** first) or Notepad on Windows, saved with the name the step asks for, such as `my-checks.md`.
+6. **Check, commit and push in GitHub Desktop** exactly as on Pro. Nothing changes here.
+
+**3. When a step needs a feature you don't have, simulate it.** Every simulation has the same four parts:
+
+1. **Run the same instruction by hand,** in a fresh ordinary chat, at the time the feature would have run it (for example, Monday at 7:00 for a scheduled job), with the same files attached.
+2. **Label the result.** The first line of the file it makes says **Simulated**, how you ran it and when, for example: *Simulated: run by hand in an ordinary chat at 7:05 on Monday, not unattended.*
+3. **Say what the simulation can't show,** in one line in `NOTES.md`, for example: *A real scheduled task would have run at 7:00 with nobody there; mine ran because I started it.*
+4. **Check it exactly as the step says.** The checks don't change on the free route, and they are where most of the points are.
+
+Never present a simulated run as a live one, not even by leaving the label off: that fails the step.
+
+**4. What you do in each class.** Classes 5, 6, 8 and 9 need nothing from Pro, and neither do steps 22, 23, 25 and 27. Everything else is below, in the steps' own words.
+
+| Class | Step | Pro feature | What you do on the free route | Label it |
+| --- | --- | --- | --- | --- |
+| 1 | 00 | A Claude project on your folder (A7) | Do A9 instead: ordinary chats, files attached, work saved by hand | "free route, no project" in your results table |
+| 2 | 02 | A connector (optional part only) | Skip it: it is optional and earns no points | Nothing |
+| 3 | 03 | A scheduled task (the reminder list) | Run the reminder-list instruction by hand at the time you would have scheduled it; save it as `work/reminder-list-run-1.md`. In `NOTES.md`, write what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written | **simulated** in the file's first line |
+| 4 | 05 | An overnight scheduled job | Start the job in an ordinary chat in the evening; do the morning check exactly as written | **simulated: not run unattended** on the pack |
+| 4 | 06 | A skill the team shares | Write `SKILL.md` as asked, then paste its steps at the top of a chat for the "with the skill" test | **simulated** on that test |
+| 4 | 07 | A skill for the month-end | Paste the skill's steps into an ordinary chat instead of adding the skill; the script, the run and the tests work as written | **simulated** |
+| 7 | 13 | Handing work off (a scheduled task or cloud session) | Give the complete instruction to a fresh ordinary chat with no other context | **simulated: not run unattended** |
+| 10 | 19 | Project permissions and connectors to narrow | In instruction 4, list what an ordinary chat can do (attach files, search the web, run code, remember things) and narrow those settings instead | Nothing: this is a real test of your own settings |
+| 10 | 20 | A separate project with only approved knowledge, and a connector | Put the five concepts in one zip, attach only that zip to a fresh chat with the project instructions pasted first, and run the tests there. Memory and incognito work on free plans | **simulated** in `project-setup.md` |
+| 11 | 21 | A scheduled job and a triggered job | Run each job by hand at its trigger: Monday at 7:00, and when you create the inbox file | **simulated** on both runs |
+| 12 | 24 | The job run in your project | Run it in a fresh chat with the brief, the Authority Envelope, the five concepts and the files the brief names attached. Without a ChatGPT run, write the transfer plan the step describes. The changed-data check is done the same way | Say so in `audit-pack.md` |
+| 13 | 26 | Projects, memory and skills in the feature drill (instruction 7) | Do the parts your plan allows; for the rest, explain how the feature works in Claude | **simulated** on those parts |
+
+**5. A worked example: class 11's Monday report.** On Pro, a scheduled task runs the Monday aged-debt report at 7:00 by itself, and its run history is your evidence. On the free route: at 7:00 on Monday, open a fresh chat, paste the project instructions, attach the files its job sheet (`work/jobs/monday-report.md`) names, and paste the job's instruction. Save the report where the step saves its runs, with the name it asks for, and make its first line *Simulated: run by hand at 7:00 on Monday in an ordinary chat.* Then check it with your review contract, exactly as a Pro student does. In `NOTES.md`, add: *Simulated. A real scheduled task would have run with nobody there; this shows the job and its checks work, not that it fires on time.*
+
+**6. What it costs you in points.** A step's "Done in Claude" criterion gives 2 of its 3 points for a clearly labelled simulated run, and that is the only point the free route can cost. Every step can still score 9 of 10, and the pass mark is 7.
+
+**7. Tips for the free route.**
+
+- **Know what you are standing in for.** The exam asks how these features work in Claude. Read the book's [Which plan has what](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/#which-plan-has-what), and if a classmate on Pro will show you a live scheduled task or skill, watch it.
+- **Free usage limits.** Free plans allow fewer messages. Attach only the files a prompt names, start a fresh chat for each big job, and if you reach the limit, save what you have and come back when it resets. Don't leave a class's work for the last evening.
+- **Keep the cost at zero, well.** The bootcamp's [Affordable AI for Knowledge Work](../docs/affordable-ai.md) and [The Quratulain Zero-Cost AI Workflow](../docs/quratulain-zero-cost-ai-workflow.md) show how to do the free route well, with checks that don't depend on the AI.
+- **You can switch.** If you buy Pro later, do A7 then and carry on: earlier steps keep their simulated labels, and later steps run live.
 
 ## Exam-style practice: scenario-based MCQs
 
