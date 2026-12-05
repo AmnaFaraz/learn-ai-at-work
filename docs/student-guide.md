@@ -11,11 +11,44 @@ Many AI courses teach people how to prompt. This bootcamp teaches you how to **d
 
 The exam practice is still extensive. Every step from 1 to 27 ends with **ten scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 270 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
 
+**Which exam?** PCAO-F is Panaversity's certification for this material. Anthropic's CCAO-F is currently open only to people who work at an organization in its Claude Partner Network, so many students book PCAO-F; class 13 explains both.
+
+## Where you are heading: three levels
+
+The 13 classes take you through three levels, so you have a useful skill long before the end. They are this bootcamp's own markers of progress, not extra certifications.
+
+| Level | Reached after | What you can do |
+| --- | --- | --- |
+| 1. AI Work Practitioner | Class 6 (steps 1 to 12) | Use AI to complete and check professional work, and explain why it can be wrong |
+| 2. AI Worker Designer | Class 10 (steps 13 to 20) | Define, set up and govern an AI Worker: its role, its brief, its checks, its limits and its knowledge |
+| 3. AI Worker Manager | Class 13 (steps 21 to 27), with the capstone, its defence and the changed-data check passed | Manage recurring work, diagnose failures, prove a complete delegated job, and get exam-ready |
+
+**Track your own progress.** Copy this list into your Step 00 `NOTES.md` and tick each class when its steps are tagged and pushed. A ticked class is your own record: a level is reached only when its steps have passed.
+
+```text
+- [ ] Class 1: Get set up and hand over your first job
+- [ ] Class 2: Your first whole job, in three deliverables
+- [ ] Class 3: A safe desk and a second opinion
+- [ ] Class 4: Overnight jobs, a shared worker and the month-end (defence)
+- [ ] Class 5: The big picture, and what AI actually is
+- [ ] Class 6: Judgment: the 4Ds and critical thinking
+      Level 1 reached: AI Work Practitioner
+- [ ] Class 7: From chatbots to AI Workers: the Role Contract
+- [ ] Class 8: The operating rhythm and the architecture (defence)
+- [ ] Class 9: The brief, and the checks before the run
+- [ ] Class 10: Authority and knowledge (defence)
+      Level 2 reached: AI Worker Designer
+- [ ] Class 11: Work that runs without you (defence)
+- [ ] Class 12: Capstone, its defence and the changed-data check
+- [ ] Class 13: Get exam-ready
+      Level 3 reached: AI Worker Manager
+```
+
 ## Start here
 
 You don't need to read this whole guide now. Do these five things, and come back to the guide one class at a time.
 
-1. **Before class 1:** work through the checklist in [What you need](#what-you-need): a laptop you can install apps on, an email address you can open, and a decision about Claude Pro. Without Pro, read [The free route, step by step](#the-free-route-step-by-step).
+1. **Before class 1:** work through the checklist in [What you need](#what-you-need): a laptop you can install apps on, an email address you can open, and a decision about Claude Pro. Without Pro, read [The free route, step by step](#the-free-route-step-by-step). If you have never used AI, also try the README's [first 15 minutes with AI](../README.md#start-here-your-first-15-minutes-with-ai): you need only a browser.
 2. **Read [How every class works](#how-every-class-works)**, the one page that explains the rhythm of every class.
 3. **Find your next class** in the contents below and read only that class: what you will be able to do, what you make, and what happens in class and at home.
 4. **Before each class, do its reading.** It is listed at the end of the class before it. If you are short of time, read the lesson marked **If you read only one** first.
@@ -145,7 +178,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 
 **ChatGPT is optional, and skipped in class.** Every step ends with an optional part that repeats the job in ChatGPT. It earns no points, so class time goes to Claude only; do it at home if you want the extra practice. Where a step asks for a second AI's opinion, a fresh Claude chat that hasn't seen the work is enough.
 
-**In your own field, at home.** Steps 1, 7, 12, 18 and 22 end with an optional box, *In your own field*: the same skill on a small job from your own work, with made-up data. Do it at home after classes 2, 4, 6, 9 and 11, and bring one line about it to the next class.
+**In your own field, at home.** Steps 1, 7, 12, 18 and 22 end with an *In your own field* box: the same skill on a small job from your own work, with made-up data. It is optional and earns no points, but it is the best way to carry the skill into your own job. If you do it, do it at home after classes 2, 4, 6, 9 and 11, and bring one line about it to the next class.
 
 **Work in each class.** The class length is left open, but the total work is not. These are the bootcamp's own estimates for a beginner: reading, the job and its checks, in class and at home together. They include the optional ChatGPT part; skipping it saves about an hour a step. Nobody has measured them in class yet, so record your own hours in NOTES.md.
 
@@ -195,7 +228,7 @@ This section explains exactly how to do the bootcamp on a free Claude account, a
 1. **Run the same instruction by hand,** in a fresh ordinary chat, at the time the feature would have run it (for example, Monday at 7:00 for a scheduled job), with the same files attached.
 2. **Label the result.** The first line of the file it makes says **Simulated**, how you ran it and when, for example: *Simulated: run by hand in an ordinary chat at 7:05 on Monday, not unattended.*
 3. **Say what the simulation can't show,** in one line in `NOTES.md`, for example: *A real scheduled task would have run at 7:00 with nobody there; mine ran because I started it.*
-4. **Check it exactly as the step says.** The checks don't change on the free route, and they are where most of the points are.
+4. **Check it exactly as the step says.** The checks don't change on the free route. Checking is what this bootcamp teaches, and work presented as checked when it wasn't fails the step.
 
 Never present a simulated run as a live one, not even by leaving the label off: that fails the step.
 
@@ -719,6 +752,21 @@ Your instructor may also require the full 2 points for Checked and governed befo
 - **Before each new milestone,** check you can do four things on your last step: hand a job to Claude without help, check it against Copperleaf's files, say what was wrong and why, and commit and push the checked work. If you can't yet, do one more guided step at the catch-up session.
 
 Finish an unfinished step before the next class. If you are two steps behind, come to the catch-up session after the milestone and agree a plan with the instructor. Don't skip the checks to catch up: a late, checked step is worth more than an on-time, unchecked one.
+
+**How to ask Claude for help.** When you are stuck, paste this into your thread and fill in the brackets. It asks Claude to teach you, not to do the work for you:
+
+```text
+I am a beginner working through the Put AI Workers to Work bootcamp.
+
+My class and step: [for example, class 3, step 03]
+What I am trying to do: [describe the task]
+What I have already tried: [what you did]
+What happened: [describe the problem, or paste the error message]
+
+Help me understand the problem and guide me through fixing it, one step at a time. Don't do my assignment for me: help me learn how to solve it myself.
+```
+
+**Go straight to your instructor, not Claude,** if you think a password or other private data has been exposed, if your accounts or setup still fail after a second try, or if something touches grading or the exam rules.
 
 ## Rules
 
