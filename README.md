@@ -10,6 +10,9 @@
 
 > 🚧 **Under development.** Every step is written in full and is being tested with learners. Expect small changes.
 
+> [!IMPORTANT]
+> **🎓 Taking this bootcamp in a class? Start with the [Student Guide](docs/student-guide.md).** It explains how the classes work and, for each of the 13 classes, what you will be able to do, what you make, what happens in class and at home, and what to read before the next class.
+
 **Why a bootcamp?** Many learners have told us the PCAO-F exam is hard. Reading alone isn't enough: you forget what you don't practise. *You don't learn to drive by reading about driving. You learn by driving. The same applies to AI.* So in every step here you do real work with AI, check it, and keep it.
 
 Welcome! **This is where your AI journey starts.** You don't need to know anything about AI, coding or GitHub to begin. If you can use email, a web browser and a spreadsheet, you are ready.
@@ -22,8 +25,6 @@ It is the hands-on companion to the book [The AI Agent Factory](https://agentfac
 > **💰 On a budget?** Read our short guide **[Affordable AI for Knowledge Work](docs/affordable-ai.md)** first: what you can do for free, what is worth paying for, and how to avoid surprise charges. On the free route, follow **[The Quratulain Zero-Cost AI Workflow](docs/quratulain-zero-cost-ai-workflow.md)**, how to do the free route well, with checks that don't depend on the AI. See also [What it costs](#what-it-costs-two-routes).
 
 **Start today:** (1) do [your first 15 minutes with AI](#start-here-your-first-15-minutes-with-ai) below; (2) follow [Step 00](step-00-readiness-check/) to make your own copy of the bootcamp (your fork) and set up the apps; (3) begin Step 01. Your work stays in your fork: never open a pull request to this repository.
-
-**Taking the bootcamp in a class?** Read the **[Student Guide](docs/student-guide.md)**: how the classes work and, for each of the 13 classes, what you will be able to do, what you make, what happens in class and at home, and what to read before the next class.
 
 ## Start here: your first 15 minutes with AI
 
