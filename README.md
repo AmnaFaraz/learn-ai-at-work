@@ -8,6 +8,8 @@
 
 **From absolute beginner to AI Worker manager.** Learn to delegate, verify and manage real work with Claude. No coding required · 27 practical steps · PCAO-F and CCAO-F preparation.
 
+**Competence first; the certificate follows.** Many AI courses teach you how to prompt. This bootcamp teaches you to delegate, manage, verify and govern AI-enabled work, and your exam preparation comes from doing that work, not in place of it.
+
 > 🚧 **Under development.** Every step is written in full and is being tested with learners. Expect small changes.
 
 > [!IMPORTANT]

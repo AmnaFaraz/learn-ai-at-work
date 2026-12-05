@@ -2,7 +2,7 @@
 
 This guide is for students who take the bootcamp [Put AI Workers to Work](../README.md) in a class with an instructor. It explains how the bootcamp and the classes work, then lists all 13 classes: what you will be able to do, what you make, what happens in class and at home, and what to read before the next class. You learn by doing: in every class you hand Claude real work for Copperleaf Supply, the bootcamp's client, and check what comes back.
 
-## What these classes are really for
+## Competence first; the certificate follows
 
 > [!IMPORTANT]
 > **This class's greatest achievement: preparation for the CCAO-F certification is a consequence of developing professional competence, rather than a substitute for it.**
