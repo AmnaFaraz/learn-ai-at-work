@@ -63,7 +63,7 @@ All in this step's `work/` folder:
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync and start a thread.** Sync your fork and pull in GitHub Desktop, as in step 1. Then start a new thread for this step in your Claude project.
+**1. Sync and open your project.** Sync your fork and pull in GitHub Desktop, as in step 1. Then open your Claude project's main chat for this step.
 
 **2. Check that Claude can make files.** In Claude Desktop, **Settings → Capabilities** must have file creation turned on (Step 00, A6). Without it, Claude can describe a spreadsheet but can't make one.
 
