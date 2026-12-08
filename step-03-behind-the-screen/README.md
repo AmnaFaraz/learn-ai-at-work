@@ -75,11 +75,19 @@ I'm doing Step 03 of the bootcamp. Don't change anything yet. Tell me, in plain 
 
 To check it worked, paste instruction 2's prompt again in your project's main chat. The connectors you turned off should no longer be in Claude's answer.
 
-**4. Add the second signature.** Open your project's instructions and add this line after the ones from Step 00:
+**4. Add the second signature.** Add one line to your project instructions, as you did in Step 00, A7:
 
-```text
-Never send, email, message, pay or delete anything, and never contact a customer. You may only draft, and drafts go in the step's work folder. If a task seems to need any of those actions, stop and ask me.
-```
+1. Click the gear icon at the top of the project to open its settings.
+2. Go to **Memory**.
+3. In **Project instructions**, after the instructions from Step 00, add this line:
+
+   ```text
+   Never send, email, message, pay or delete anything, and never contact a customer. You may only draft, and drafts go in the step's work folder. If a task seems to need any of those actions, stop and ask me.
+   ```
+
+4. Click **Save changes**, if the app shows it.
+
+You should see both the Step 00 instructions and the new line in **Project instructions** when you open **Memory** again.
 
 Then make Claude ask before it acts (the click path is in [Finding things in the apps](../step-00-readiness-check/README.md#make-it-ask-before-it-acts)): in the thread, open the permission setting below the message box and choose the option that asks you before each action, rather than one that lets Claude act alone. The book's [Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/) shows where it is.
 
