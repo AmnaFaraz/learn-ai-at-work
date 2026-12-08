@@ -132,7 +132,7 @@ Using the same figures, make five slides for Amira's Monday meeting, step-02-thr
 
 **9. Check them.** Do the rest of [Check it](#check-it), and write your results in `work/my-checks.md`.
 
-**10. Optional, on a paid plan: a connector.** Copy the `copperleaf` folder's CSV files into a folder in your own Google Drive. In Claude, connect Google Drive (**Settings → Connectors**), and ask for the same summary as a dashboard that reads from that Drive folder, following the book's [Data, "Going further"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/). In `work/dashboard-note.md`, write when a connector beats an upload (for example, data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
+**10. Optional, on a paid plan: a connector.** Copy the `copperleaf` folder's CSV files into a folder in your own Google Drive. In Claude, connect Google Drive (**Settings → Plugins**), and ask for the same summary as a dashboard that reads from that Drive folder, following the book's [Data, "Going further"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/). In `work/dashboard-note.md`, write when a connector beats an upload (for example, data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
 
 ## Optional: repeat it in ChatGPT
 

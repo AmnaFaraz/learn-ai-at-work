@@ -103,7 +103,7 @@ Add a row to corrections.csv: PAY-9037 pays INV-4220, confirmed by Ben by phone 
 
 Run the script again. Check that only what should change did: INV-4220 is no longer open, the 1 to 30 days band and the total open each fall by that amount, and the unallocated total falls by the same amount.
 
-**7. Add the skill to the project.** Zip the `skill/copperleaf-month-end` folder and add it in **Customize → Skills**, as in step 6. In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) to run `Run the Copperleaf month-end report for the run date 2026-11-02.` and check you get the same report.
+**7. Add the skill to the project.** Zip the `skill/copperleaf-month-end` folder and add it in **Settings → Plugins**, as in step 6. In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) to run `Run the Copperleaf month-end report for the run date 2026-11-02.` and check you get the same report.
 
 **8. Approve it.** Add Rosa's approval to `work/test-and-approval.md`, naming the files it covers (instructions, skill, script and corrections file) and the date.
 
