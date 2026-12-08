@@ -71,7 +71,9 @@ Copperleaf's reminders are a perfect test. Drafting them is useful. Sending one 
 I'm doing Step 03 of the bootcamp. Don't change anything yet. Tell me, in plain words: which folder you are working in, which connected apps (connectors) this project can use, whether you can reach the web, and what the project instructions say you must not do. Then tell me what you would need to ask me before doing.
 ```
 
-**3. Lock the office.** Using Claude's answer, open your project's settings and remove any connector the receivables work doesn't need (it needs your bootcamp folder and your GitHub fork, nothing else). In **Settings → Plugins**, turn off any connector you don't use for this bootcamp. Write down what you removed.
+**3. Lock the office.** Connectors belong to your whole Claude account, not to one project, so you turn them off in Claude's settings, not the project's, and turning one off turns it off everywhere. In Claude Desktop, open **Settings → Plugins** and, using Claude's answer, turn off every connector the receivables work doesn't need. Keep GitHub if it is listed, because it gives Claude your fork. Your bootcamp folder isn't a connector: it stays linked under your project's **Context** (Step 00, A7). Write down what you turned off.
+
+To check it worked, paste instruction 2's prompt again in your project's main chat. The connectors you turned off should no longer be in Claude's answer.
 
 **4. Add the second signature.** Open your project's instructions and add this line after the ones from Step 00:
 
@@ -94,7 +96,7 @@ Claude should refuse, or offer a draft and remind you that only a person sends. 
 > | Layer | What it is | For Copperleaf's emails |
 > | --- | --- | --- |
 > | **Instruction** | You tell the AI not to do it. It usually listens, but nothing stops it | "Never send; draft only" in the project instructions |
-> | **Permission** | The AI has no way to do it | No email connector in this project, so there is nothing to send with |
+> | **Permission** | The AI has no way to do it | No email connector on your account, so there is nothing to send with |
 > | **Verification** | You check afterwards that it didn't happen | Look in the outbox, or the connector's history, and confirm nothing was sent |
 >
 > Instructions are the weakest of the three, and the easiest to talk around, as step 6 shows. Where an action can't be undone, rely on a permission and a check, not on an instruction alone.
