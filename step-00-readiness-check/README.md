@@ -52,7 +52,7 @@ Do each of these once. Where a screen looks different from what is described her
 
 **A5. Install Claude, and sign in.** Install [Claude Desktop](https://claude.com/download) and sign in. We recommend doing all the bootcamp's work in Claude. If you also want to practise in ChatGPT, which every step offers as an optional extra, install the [ChatGPT desktop app](https://chatgpt.com/download/) and sign in to it too. The book's [Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/) walks you through it, including two choices to make before your first message and how to make each app ask before it acts.
 
-**A6. Let Claude make files.** In Claude Desktop, open **Settings → Capabilities** and make sure **Code execution and file creation** is on (newer versions call it **Create and edit files**). Claude needs it to make sheets, documents and slides, and to use skills ([Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Anthropic). You will find your skills under **Customize → Skills** later in the bootcamp, when you write your first one.
+**A6. Let Claude make files.** In Claude Desktop, open **Settings → Capabilities** and make sure **Code execution and file creation** is on (newer versions call it **Create and edit files**). Claude needs it to make sheets, documents and slides, and to use skills ([Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Anthropic). You will find your skills under **Settings → Plugins** later in the bootcamp, when you write your first one.
 
 **A7. Create your Claude project.** In Claude Desktop, create a new project called `learn-ai-at-work`. Add your local `learn-ai-at-work` folder (the one GitHub Desktop just made) and your GitHub fork to it. Then add these project instructions (working in a project on your own folder needs a Claude Pro plan or higher; see [What it costs](../README.md#what-it-costs-two-routes)):
 
@@ -75,7 +75,7 @@ When you add your GitHub fork, Claude asks you to connect your GitHub account: s
 Without changing anything, tell me exactly what you can do in this project: can you read and write files in my folder, run terminal commands (including git), and read or write my GitHub fork? For each, say how you know: a setting you can see, or only an assumption.
 ```
 
-Then check its answer yourself: in Claude Desktop, look at the project's settings and **Settings → Connectors**; on GitHub, open your profile picture → **Settings → Applications** to see which apps can reach your fork and whether they can write to it. In `NOTES.md`, note each thing Claude can do, and whether it is limited by a configured permission or only by the instruction. *Optional harmless test:* ask Claude to run `git status` in your folder. It only reads, and whether Claude asks you first, does it, or says it can't shows you whether it has terminal access.
+Then check its answer yourself: in Claude Desktop, look at the project's settings and **Settings → Plugins**; on GitHub, open your profile picture → **Settings → Applications** to see which apps can reach your fork and whether they can write to it. In `NOTES.md`, note each thing Claude can do, and whether it is limited by a configured permission or only by the instruction. *Optional harmless test:* ask Claude to run `git status` in your folder. It only reads, and whether Claude asks you first, does it, or says it can't shows you whether it has terminal access.
 
 A project keeps one piece of work together. You brief Claude in the project's main chat, and its coordinator starts threads for the work itself; you don't open them ([Projects redesigned](https://claude.com/resources/articles/projects-redesigned), Anthropic). If you don't have projects on your account yet, open your `learn-ai-at-work` folder in the **Code** tab of Claude Desktop instead, and paste the same instructions as your first message. In the Code tab, start a new session wherever a step says to use the main chat or a fresh thread.
 
@@ -273,12 +273,12 @@ Click the model menu under the message box; it shows the current model's name. T
 
 ### Memory
 
-- **Claude:** open **Settings** and find **Memory**. You can see what it holds, edit it and delete it.
+- **Claude:** open **Settings → Your Claude** and find **Memory**. You can see what it holds, edit it and delete it.
 - **ChatGPT:** open **Settings → Personalization → Memory**, then **Manage**.
 
 ### Skills and connectors
 
-- **Claude:** skills are under **Customize → Skills** (upload a skill's folder as a zip). Connectors are under **Settings → Connectors**.
+- **Claude:** skills and connectors are both under **Settings → Plugins**. To add a skill, upload its folder as a zip.
 - **ChatGPT:** connectors are under **Settings → Apps** (some plans call them connectors). Skills, where your plan has them, are in the same area.
 
 ### A scheduled task
