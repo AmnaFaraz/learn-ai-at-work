@@ -66,7 +66,7 @@ The book's answer is a **KSoR**: each rule written once, as a **concept** with a
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief (changing or writing them where this step says so), then improve your work with the [prompt for anything you write](../docs/panaversity-ai-method.md#a-prompt-for-anything-you-write), and check and keep it as **Check it** and **Keep it** say.
 
-**1. Sync, start a thread, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, start a new thread for this step, and paste:
+**1. Sync, open your project, and bring the living documents forward.** Sync your fork, pull in GitHub Desktop, open your Claude project's main chat, and paste:
 
 ```text
 I'm doing Step 20 of the bootcamp. Copy step-19-authority-envelope/work/role-contract.md, brief.md, review-contract.md and authority-envelope.md to step-20-knowledge-and-state/work/, unchanged. Never commit or push.
