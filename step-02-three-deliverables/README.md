@@ -45,7 +45,7 @@ All in this step's `work/` folder:
 - `work/claude/monday-slides.pptx`: five slides for Amira's Monday meeting
 - `work/claude/figures.csv`: the checked figures every later step uses
 - Optional: `work/chatgpt/`, the same files made in ChatGPT
-- `work/my-checks.md`: the three totals you worked out by hand, and whether all three deliverables agree
+- `work/my-checks.md`: Rosa's decisions on the eight payments that need a person, the three totals you worked out by hand, and whether all three deliverables agree
 - Optional, on a paid plan: `work/dashboard-note.md`, on the same view built as a dashboard through a connector
 - `work/memo-rounds.md`: the memo's review rounds with the Dr. Gilsdorf method, each with its grade, and the second AI's review
 - `NOTES.md`: where Claude saved each file (and, if you used ChatGPT, how the two compared)
@@ -67,12 +67,17 @@ All in this step's `work/` folder:
 
 **2. Check that Claude can make files.** In Claude Desktop, **Settings → Capabilities** must have file creation turned on (Step 00, A6). Without it, Claude can describe a spreadsheet but can't make one.
 
-**3. Settle the figures first.** One set of figures, then three shapes. Paste:
+**3. Settle the figures first.** One set of figures, then three shapes. First, Rosa has read your step 01 summary and decided on the eight payments that need a person. Write her decisions in your own words in `work/my-checks.md`, under the heading "Rosa's decisions":
+
+- **Apply three, as the files show:** PAY-9035's 50.49 to INV-4247 as a part payment (50.50 stays open); 281.05 of PAY-9036 to INV-4242, with the 120.00 extra held as unallocated (policy 8.1); and PAY-9038 to INV-4197 (1,395.69) and INV-4256 (1,442.92), as Westgate's remittance (`emails/04`) shows.
+- **Hold the other five as unallocated:** Riverside's PAY-9037 until Ben confirms with the customer what it pays (you do that in step 07), and PAY-9039, PAY-9040, PAY-9041 and PAY-9042 until the customer is contacted (policy 8.2).
+
+Then paste:
 
 ```text
 I'm doing Step 02 of the bootcamp. First, settle the figures, and make no deliverables yet.
 
-Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply only rows marked "matched", and anything I noted in step-01-first-whole-job/work/my-checks.md. Leave every "needs a person" payment unapplied.
+Start from copperleaf/invoices.csv (the ledger before last week's payments) and apply last week's payments using my checked matches in step-01-first-whole-job/work/claude/payment-matches.csv: apply the rows marked "matched" (with any correction I noted in step-01-first-whole-job/work/my-checks.md), and the three payments Rosa approved under "Rosa's decisions" in step-02-three-deliverables/work/my-checks.md, exactly as she approved them. Leave every other "needs a person" payment unapplied, and give me the total left unallocated.
 
 Then, as of Monday 2 November 2026, list every invoice still open, with customer, invoice date, due date, amount still open, days overdue (2 November minus the due date) and age band: not yet due, 1-30, 31-60, 61-90, over 90. Keep disputed invoices out of the bands and show them on their own line.
 
@@ -158,7 +163,7 @@ Using the same figures, make five slides for Amira's Monday meeting, step-02-thr
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
 
-If you left Riverside's 495.46 unapplied (the safer choice), your figures as of 2 November 2026 should be:
+With Rosa's three decisions applied and the other five payments held, so that **2,413.22** is unallocated, your figures as of 2 November 2026 should be:
 
 | Band | Amount |
 | --- | --- |
@@ -170,7 +175,7 @@ If you left Riverside's 495.46 unapplied (the safer choice), your figures as of 
 | Disputed (INV-4199, on its own line) | 1,084.06 |
 | **Total still open** | **36,878.25** |
 
-The overdue total (1 to 90 days) is **17,765.64**. If you applied Riverside's payment to INV-4220, the 1 to 30 band is 11,946.45 and the total is 36,382.79. Either way, the sheet, the memo and the slides must all show the same figures.
+The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40**, the run applied only the exact matches and left out Rosa's decisions; if it is 36,382.79, it applied Riverside's payment, which nobody has confirmed yet. The sheet, the memo and the slides must all show the same figures.
 
 </details>
 
