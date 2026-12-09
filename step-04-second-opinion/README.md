@@ -120,7 +120,7 @@ This is the human check. It comes last, and nobody else can do it.
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Eleven short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all eleven against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude drafts a client proposal and then grades it 9/10 against the goal. The manager asks whether that grade means it's ready. What is the best answer? *Choose one.*
 
@@ -192,10 +192,17 @@ This is the human check. It comes last, and nobody else can do it.
 - **C.** Because one thread can't hold both the draft and the grading notes
 - **D.** So the grader isn't marking its own work, which keeps the grade fair
 
+**11.** A writer has run three rounds. The grade went 7, 8.5 and 8.5, and every fact checks out against its source. What should happen next? *Choose one.*
+
+- **A.** Stop the rounds and send the draft on for the person's final check
+- **B.** Keep going until the grade reaches 10, however many rounds it takes
+- **C.** Write a new, easier grading guide so the next round scores higher
+- **D.** Ask the reviewer AI to grade again until both reviewers agree on 9
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all eleven</summary>
 
 **1. B.** A writer grading its own work is not a check. Use a separate reviewer and a person's check of each fact against its source. Another self-review with its checks recorded (A), a high score against the goal (C) or another model's grade (D) is still opinion. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
 
@@ -216,6 +223,8 @@ This is the human check. It comes last, and nobody else can do it.
 **9. A.** A failed check outweighs a grade. More rounds (B) don't verify a fact, a high grade (C) says nothing about this one, and plausibility (D) isn't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/)
 
 **10. D.** Separating writer and reviewer avoids self-grading bias. Cost (A), mixing models (B) and space (C) aren't the reason. *Domain 4: Workflow Design and Integration. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
+
+**11. A.** When the grade levels off and the checks pass, more rounds add little: stop and hand it to the person who checks it. Chasing a 10 (B) wastes rounds, changing the guide (C) makes the grade meaningless, and regrading until agreement (D) is opinion-shopping. *Domain 2: Output Evaluation and Quality Control. Read:* [Steps 1 to 3: Claude writes and grades its own work](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-1-to-3-claude-writes-and-grades-its-own-work/)
 
 </details>
 

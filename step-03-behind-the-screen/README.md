@@ -177,7 +177,7 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A Claude project is told in its instructions: "Never email customers." The connected email tool still allows sending. A colleague says the instruction makes it safe. What is true? *Choose one.*
 
@@ -249,10 +249,31 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 - **C.** A different model that is better at following folder rules
 - **D.** A higher effort level, so Claude takes more care where it looks
 
+**11.** A scheduled task checking 20 invoices crashes at invoice 8 and restarts on a fresh desk. What lets it carry on without redoing invoices 1 to 7? *Choose one.*
+
+- **A.** The old desk keeps its files after a crash, so the new run can read them there
+- **B.** Memory recalls where the last run stopped and passes that on to the next one
+- **C.** The model keeps the earlier run's context and continues from the same point
+- **D.** Each decision was saved to a progress list off the desk, which it reads first
+
+**12.** If the connection drops while a payment is being sent, the payment system may try again. Which design stops the same invoice being paid twice? *Choose one.*
+
+- **A.** An instruction telling the worker never to send the same payment twice
+- **B.** One payment ticket for each approved invoice, paid by the system once
+- **C.** A person who checks the bank statement each week for repeated payments
+- **D.** A note in the project that records each payment as soon as it has been sent
+
+**13.** A colleague says the model "remembers" each chat because it runs inside the session's computer. Which statement is accurate? *Choose one.*
+
+- **A.** The model runs inside the session's computer and keeps its own notes on that desk
+- **B.** The model keeps what it learned in each call, so later calls already know it
+- **C.** It is stateless: it keeps nothing between calls, only what its context holds
+- **D.** The model forgets between calls only when memory is turned off in Settings
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. C.** Instruction, permission and verification are three different layers. An instruction asks, however carefully a person checks its wording or however often it is repeated (A, D), and the model (B) doesn't change what the tool can do. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
 
@@ -273,6 +294,12 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 **9. A, C.** Outward, consequential or irreversible actions need a person's approval. Moving a file into a review folder (B) and flagging in an internal tracker (D) are reversible and stay inside the team. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/)
 
 **10. B.** Grant only what the task needs. An instruction (A) isn't a limit, and the model (C) or effort (D) doesn't change what Claude can reach. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/)
+
+**11. D.** Anything that must survive goes off the borrowed desk the moment it is decided, so a fresh desk reads the progress list and starts at invoice 8. The desk is cleared (A), and memory (B) and the model (C) don't hold the run's progress. *Domain 4: Workflow Design and Integration. Read:* [Brightline's payment run, behind the screen](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/brightlines-payment-run-behind-the-screen/)
+
+**12. B.** The payment system pays each ticket once and refuses a repeat, so the protection doesn't depend on anyone's care. An instruction (A) asks rather than prevents, a weekly check (C) finds the double payment after it has gone, and a note (D) records it without stopping it. *Domain 4: Workflow Design and Integration. Read:* [Brightline's payment run, behind the screen](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/brightlines-payment-run-behind-the-screen/)
+
+**13. C.** The model reads a context and returns text or a tool call, keeping nothing from one call to the next; the harness builds the context and the session's computer is a borrowed desk that is removed. A and B describe a model with its own memory, and the memory setting (D) adds notes to the context; it doesn't change the model. *Domain 3: Capability, Model, and Context Selection. Read:* [The Architecture](https://agentfactory.panaversity.org/claude-and-chatgpt-2/architecture/overview/)
 
 </details>
 

@@ -162,7 +162,7 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude recommends switching suppliers because "Supplier B is 15% cheaper." Before acting, what should the buyer ask first? *Choose one.*
 
@@ -234,10 +234,31 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 - **C.** The full analysis, so readers can follow every step of it
 - **D.** The recommendation and a summary of why Claude made it
 
+**11.** An AI memo says "Paying suppliers 20 days early costs us nothing," but the treasury note says early payments will draw on a credit line at 9%. What is the claim's evidence status? *Choose one.*
+
+- **A.** Supported: the memo states it plainly and cites the payment schedule
+- **B.** Not supported: no evidence has been given yet, so it is still unknown
+- **C.** Contradicted: the evidence says otherwise, so don't use it as is
+- **D.** Uncertain: the evidence can't decide it, so name the check that would
+
+**12.** Claude backs a market claim with a citation to an industry report. What should the analyst do before relying on it? *Choose one.*
+
+- **A.** Nothing more: a citation shows the report exists and makes the claim reliable
+- **B.** Ask Claude to quote the exact sentence from the report that supports the claim
+- **C.** Check the link's domain belongs to a known research firm
+- **D.** Open the report, check it says this, and check the date it was true for
+
+**13.** A manager asks Claude to "confirm that the new supplier is cheaper." Claude agrees. What is the main problem? *Choose one.*
+
+- **A.** The request was too short for Claude to understand which supplier was meant
+- **B.** The question assumes the answer, and models tend to agree with the asker
+- **C.** Claude can't compare prices unless both price lists are in a spreadsheet
+- **D.** The manager should have asked a second AI to confirm the same thing again
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. B.** The checkpoint's four questions separate claim, evidence and assumptions. Agreement (A) and confidence (C) aren't evidence, and a past recommendation (D) doesn't test this claim. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
 
@@ -258,6 +279,12 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 **9. C.** When production is delegated, judgment is the job: deciding what to trust, what to check and what to do stays human. The others give reasons the book doesn't. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.1 Why judgment is the job](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/why-judgment-is-the-job/)
 
 **10. A.** A decision note lays out who decides, the options, the evidence and the assumptions. Confidence (B) isn't evidence, the full analysis (C) isn't a one-page note, and Claude's reasons (D) leave out the other options and who decides. *Domain 1: Task Definition and Prompting. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
+
+**11. C.** When the evidence says something different, the claim is contradicted: say what the evidence shows instead. Stating it plainly (A) isn't support, and here evidence exists (B) and it decides the question (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
+
+**12. D.** A citation makes two claims, that the source exists and that it says this, so open it and check both, and its date. A (trusting it), B (asking the AI again) and C (judging by the domain) skip opening the source. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
+
+**13. B.** Assumptions hide in questions too: "confirm" invites agreement (sycophancy), so ask neutrally and check the figures. Length (A) and file format (C) aren't the issue, and a second AI asked to confirm (D) inherits the same framing. *Domain 1: Task Definition and Prompting. Read:* [0.4.3 Claims, evidence and assumptions](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/claims-evidence-assumptions/)
 
 </details>
 
