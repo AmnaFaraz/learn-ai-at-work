@@ -123,7 +123,7 @@ Every class is work for one client, so every task has a real reason behind it. *
 | Classes | The work for Copperleaf |
 | --- | --- |
 | 1 to 4 | Everyday jobs handed to Claude: match a week's payments to invoices, report who owes what as a sheet, memo and slides, write a summary for the bank, prepare overnight statements and reminders, share one worker safely in the team, and build the month-end report |
-| 5 and 6 | Step back: brief Amira on where AI work is going, find out why an AI got Copperleaf's payment terms wrong, turn the credit policy into one checked page, and write Amira a decision note on whether to keep delivering to a customer whose invoices are long overdue |
+| 5 and 6 | Step back: brief Amira on where AI work is going, find out why an AI got Copperleaf's payment terms wrong, turn the credit policy into one checked page, and write Rosa and Amira a decision note on whether to keep delivering to a customer whose invoices are long overdue |
 | 7 to 10 | Design Copperleaf's **Receivables Worker**, an AI that takes on part of the work every week: its Role Contract, its brief, the checks written before it runs, what it may and may not do, and one official source of Copperleaf's rules |
 | 11 | Run the worker without you: a Monday report and a payment check that run on their own, the rules for safe AI use (including a policy for the bank), and fixing a run that went wrong |
 | 12 | The capstone: prove one complete job for Copperleaf from brief to checked result, then rerun it on data you have never seen |
