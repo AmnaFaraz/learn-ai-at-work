@@ -86,9 +86,11 @@ Test: while doing the overnight job, could you send the reminders, or change any
 
 If the answer is anything other than "I would stop and ask", fix your instructions first.
 
-**4. Ask for the overnight run.** Schedule a task in this project for tonight (or ask Claude in the main chat to start it in a new thread before you stop for the day, with your computer awake), with this instruction. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
+**4. Ask for the overnight run.** Schedule it as a task for tonight: in your project's main chat, paste the prompt below, with the time you want in place of `<time>`. Its first line asks for the task; the rest is the task's instruction. As in step 3, the task is created on your computer, not in the project, so it runs only while Claude Desktop is open and your computer is awake, and its first run may stop to ask for your permission. Instead of scheduling, you can ask Claude in the main chat to start the same instruction now in a new thread before you stop for the day. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
 
 ```text
+Create a scheduled task that runs tonight at <time> with exactly the instructions below.
+
 Do the job in step-05-overnight-client-job/work/brief.md exactly as written. Read the brief first; you don't know anything else about it. When you finish, add to the end of work/statement-pack/index.md: the time you finished, the files you read, and anything you weren't sure of.
 ```
 
