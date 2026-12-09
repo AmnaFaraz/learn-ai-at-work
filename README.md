@@ -150,6 +150,7 @@ You don't need to learn these now. Come back here whenever a word is new.
 | **Thread** | One piece of work inside a project. You brief Claude in the project's main chat, and its coordinator starts the threads itself |
 | **Markdown** | A simple way of writing formatted text with marks such as `#` for a heading. AI reads and writes it ([Chapter 0.2](https://agentfactory.panaversity.org/how-ai-works/markdown/overview/)) |
 | **CSV file** | A spreadsheet saved as plain text, one row per line. Copperleaf's lists are CSV files, and any spreadsheet app opens them |
+| **Artifact** | A live sheet, doc or deck that Claude makes and you keep editing. It stays in Claude's Artifacts tab; a file you save from it is only a copy, which doesn't change when the artifact does (step 2) |
 | **GitHub** | A website that keeps files and every change ever made to them. Your bootcamp work lives there |
 | **Repository (repo)** | A folder of files that GitHub keeps track of, with its whole history |
 | **Fork** | Your own copy of the bootcamp's repo on GitHub, where you do your work |
@@ -158,7 +159,7 @@ You don't need to learn these now. Come back here whenever a word is new.
 | **Commit** | Saving a set of changes to your repo's history, with a short note saying what changed |
 | **Push** | Sending your commits from your computer up to GitHub |
 | **Tag** | A name stuck on one commit, such as `step-01-done`, so a grader can find it |
-| **Dr. Gilsdorf method** | Improving your work in many small rounds toward 9.5: an AI runs the checks and grades it out of 10, you improve it a little, and repeat, then a different AI gives an independent review. A failed check outweighs any grade. Step 4 of the Panaversity AI Method; first used in step 2 |
+| **Dr. Gilsdorf method** | Improving your work in many small rounds toward 9.5: an AI runs the checks and grades it out of 10, you improve it a little, and repeat, then a different AI gives an independent review. A failed check outweighs any grade. Step 4 of the Panaversity AI Method; learned in step 4 |
 | **Review contract** | The checks you agree before you hand over a job, so you know what "good" means before you see the result ([Chapter 6](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/overview/)) |
 | **Receivables words** | Invoice, credit limit, remittance, write-off and the rest are explained in [Receivables in five minutes](copperleaf/README.md#receivables-in-five-minutes), in Copperleaf's folder |
 | **Branch** | A separate line of changes in your repo. Your own work is on `main`; a cloud session puts its changes on a branch of its own, so nothing reaches `main` until you merge it ([Step 00](step-00-readiness-check/README.md#finding-things-in-the-apps)) |
@@ -185,7 +186,8 @@ You will install two free apps in Step 00, with step-by-step help: [Claude Deskt
 | Subscription | None | Claude **Pro** or higher (the bootcamp is built around it) |
 | Where you work | Ordinary chats: attach the files a step names (or a zip) and save what the AI makes into `work/` yourself (Step 00, A9) | A Claude project on your own folder (Step 00, A7) |
 | Handing over jobs, checking, governance | ✅ Every step | ✅ Every step |
-| Sheets, documents and slides | ✅ Within the free usage limits | ✅ |
+| Docs and slides | ✅ Within the free usage limits | ✅ |
+| Sheets | A table in a doc instead (the book's free-plan version), with its totals checked by hand | ✅ |
 | Scheduled and triggered work, connectors, skills, cloud sessions | *Simulated*: you run the same instruction by hand and label it **simulated** | ✅ Run for real |
 | ChatGPT | Optional on both routes: extra practice, no points (a free ChatGPT account is enough) | Optional |
 | What it shows a grader | That you can design, run and check the work | That you have also run it live |
