@@ -33,7 +33,8 @@ An **aged receivables report** sorts what customers owe by how late it is. It is
 - How to ask for a deliverable in the form its reader needs: a sheet, a document or a deck.
 - How to make three deliverables from one set of figures, so they agree.
 - The difference between an artifact you keep editing and a file you save from it, and how to keep a copy in your folder.
-- Four ways to improve a doc: type in it yourself, ask Claude about some selected words, leave a comment for Claude, or ask in the chat.
+- Four ways to improve a doc: type in it yourself, ask Claude about some selected words, leave a comment for Claude, or ask in the chat. A sheet and a deck change in the same ways: type in them, ask Claude about a part, or ask in the chat.
+- How to check who can open an artifact before anyone else sees it.
 - How to check a deliverable's numbers against its sources, not against each other.
 - Optional, on a paid plan: when a connector to your data beats uploading a file.
 
@@ -48,7 +49,7 @@ Three artifacts in Claude, which stay in its **Artifacts** tab, and a copy of ea
 - Optional: `work/chatgpt/`, the same files made in ChatGPT
 - `work/my-checks.md`: Rosa's decisions on the eight payments that need a person, the three totals you worked out by hand, and whether all three deliverables agree
 - Optional, on a paid plan: `work/dashboard-note.md`, on the same view built as a dashboard through a connector
-- `NOTES.md`: the name of each artifact and where its copy is saved, one line for each of the four ways you improved the memo, and (if you used ChatGPT) how the two apps compared
+- `NOTES.md`: the name of each artifact and where its copy is saved, one line for each of the four ways you improved the memo, one line for each of the three ways you changed the slides, and (if you used ChatGPT) how the two apps compared
 
 ## Key concepts
 
@@ -100,6 +101,12 @@ Tell me which cell holds the grand total. Don't save a file yet.
 
 Open the sheet and click the grand total: it should show a formula, not a typed number.
 
+**5a. Work in the sheet yourself (about 10 minutes).** A sheet is live too: you and Claude edit the same cells ([Sheets](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/sheets/)). On the free route, your table is in a doc, so skip this and go on to instruction 6.
+
+1. **Ask Claude about some cells.** On the Summary tab, select one band total, right-click and choose **Ask Claude**. Ask which rows of the Invoices tab it adds up, and check the answer against the formula you see.
+2. **Type in it yourself.** In an empty cell, type your own SUM of the open amounts on the Invoices tab. It should equal the grand total. Then delete your cell.
+3. **Look at the version history.** Open **Version history** and see the versions Claude and you have made. Don't restore one: restoring an old version also removes every edit made after it.
+
 **6. Make the memo.** Paste:
 
 ```text
@@ -109,8 +116,8 @@ Using the same figures and copperleaf/policies/credit-and-collections-policy.md,
 **6a. Improve the memo together (about 20 minutes).** A doc is live: you and Claude both work on it. Open the memo and improve it once in each of the book's four ways ([Docs](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/docs/)):
 
 1. **Type in it yourself,** for a small fix, such as a heading or a word you would put differently.
-2. **Select some words and click Ask Claude,** to change only those words, for example to make one paragraph shorter.
-3. **Select some words, click Comment and mention @Claude,** for a change you want explained, for example `@Claude cite the policy section for this hold`. Claude makes the change and says why.
+2. **Select some words and click Edit with Claude** (your app may show **Ask Claude**), to change only those words, for example to make one paragraph shorter.
+3. **Select some words and click Comment,** for a change you want explained. **@Claude** is already in the comment box: write what you want changed, for example `cite the policy section for this hold`, and send it with **Send to Claude** ticked. Claude makes the change and says why.
 4. **Ask in the chat,** for a big change. Paste:
 
    ```text
@@ -125,7 +132,19 @@ After each change, check that no figure moved. In `NOTES.md`, write one line for
 Turn the Overdue accounts memo into five slides for Amira's Monday meeting, called "Monday meeting": 1) title and report date, 2) total owed and how much is overdue, 3) a bar chart of the age bands, 4) the five largest balances, 5) what needs a decision this week. Every number must come from figures.csv. Put the source file and date in a small footer on slides 2 to 5. Don't save a file yet.
 ```
 
-Present the deck as Amira would see it: open it, press **F** for full screen, and move through it with the arrow keys.
+Then change the deck once in each of the book's three ways ([Slides](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/slides/)), and check after each change that no figure moved:
+
+1. **Type in it yourself,** for a small fix, such as a shorter slide title.
+2. **Leave a comment for Claude.** Click **Comment**, click a slide or a box on it, write the change you want, and send it with **Send to Claude** ticked.
+3. **Ask in the chat,** for a big change. Paste:
+
+   ```text
+   In the Monday meeting slides, show the amount on each bar of the age-band chart on slide 3, exactly as in figures.csv, with no rounding. Tell me what you changed.
+   ```
+
+Present the deck as Amira would see it: click **Present**, press **F** for full screen, and move through it with the arrow keys. Press **Escape** to end.
+
+**7a. Check who can open them.** A new artifact is private: only you can open it until you share it. Open **Share** on the sheet, the memo and the slides, and confirm that each one is still open only to you. Don't share them: nothing goes to anyone before the checks are done and the right person has signed. And open artifacts other people share with you only if you trust them: a page can hide instructions that try to trick an AI.
 
 **8. Save a copy of each, last.** A copy doesn't change when its artifact does, so save the copies only now that all three are final. Paste:
 
@@ -139,9 +158,9 @@ See for yourself that a copy is only a copy: type one word into the memo artifac
 
 **9. Check them.** Do the rest of [Check it](#check-it), and write your results in `work/my-checks.md`.
 
-**10. Optional, on a paid plan: a connector.** Copy the `copperleaf` folder's CSV files into a folder in your own Google Drive. In Claude, connect Google Drive (**Settings → Plugins**), and ask for the same summary as a dashboard that reads from that Drive folder, following the book's [Data, "Going further"](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/). In `work/dashboard-note.md`, write when a connector beats an upload (for example, data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
+**10. Optional, on a paid plan: a dashboard through a connector.** Put your checked `step-02-three-deliverables/work/claude/figures.csv` in a folder in your own Google Drive and open it as a Google Sheet. (Use `figures.csv`, not `copperleaf/invoices.csv`: the invoices file is from before last week's payments, so its total can't match your sheet.) In Claude, connect Google Drive, and Google Sheets if your app lists it separately (**Settings → Plugins**). Then ask for the age bands and the five largest balances as a Claude Data dashboard that reads from that Google Sheet. Check it the way the book's [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/) page says: open the query behind the total owed and answer three questions (what is counted, which dates, what is left out), then check that the total is the same as your sheet's grand total. (The book's "Going further" does the same with a BigQuery practice dataset.) In `work/dashboard-note.md`, write what the query showed, when a connector beats an upload (for example, data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
 
-**11. Optional: one more kind of artifact.** The book shows three more forms a piece of work can take: [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/), [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/) and [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/). Try one with the same figures, for example a whiteboard that plans Monday's chase-up calls, or a one-page printable handout of the age bands. In `NOTES.md`, write which reader it would suit better than the sheet, the doc or the slides, and why.
+**11. Optional: one more kind of artifact.** The book shows three more forms a piece of work can take: [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/), [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/) and [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/). Try one with the same figures, for example a whiteboard that plans Monday's chase-up calls (Whiteboards need a paid plan), or a one-page printable handout of the age bands. In `NOTES.md`, write which reader it would suit better than the sheet, the doc or the slides, and why.
 
 ## Optional: repeat it in ChatGPT
 
@@ -161,7 +180,10 @@ See for yourself that a copy is only a copy: type one word into the memo artifac
 - [ ] **The payments really were applied.** Pick two invoices that a matched payment paid last week. Neither should appear as open.
 - [ ] **The disputed invoice is on its own line,** and is not counted as overdue in the bands.
 - [ ] **The sheet uses formulas.** In the sheet artifact, click a band total on the Summary tab. It shows a formula, not a typed number. (On the free route, your table in a doc has no formulas: add each band total up yourself instead.)
+- [ ] **The formulas cover every row.** A formula that stops at the old last row is a common mistake. Add a test row at the bottom of the Invoices tab with an open amount of 1,000.00 and a due date after 2 November 2026. The grand total and the not-yet-due total should each rise by exactly 1,000.00. Then delete the test row and check that both totals are back. (Not on the free route: there you add the totals up yourself.)
 - [ ] **All three agree.** The total owed and the overdue total are the same in the sheet, the memo and the slides.
+- [ ] **No rounded figures.** The slides show each figure exactly as the sheet does, such as 36,878.25, not "36.9k": a rounded number can hide a mistake.
+- [ ] **All three are still private.** On each artifact, **Share** shows that only you can open it.
 - [ ] **The copies match.** Each copy in `work/claude/` shows the same total owed as its artifact, and the memo copy has the changes you made in instruction 6a.
 - [ ] **Every policy claim in the memo is right.** Open the policy at each section the memo cites and check it says that.
 
@@ -320,7 +342,7 @@ The overdue total (1 to 90 days) is **17,765.64**. If your total is **40,048.40*
 
 **11. D.** Claude Design makes things people look at, such as posters and handouts, and uses a saved design system for the brand; you still check it at real size and read every word. A whiteboard (A) is for thinking before the answer is known, a sheet (B) is for figures, and a description (C) isn't the notice. *Domain 3: Capability, Model, and Context Selection. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
 
-**12. B.** Design does not keep old versions yet, so save a PDF before a big change; to go back, you redo the changes. A (version history) is wrong, a comment (C) saves nothing of the layout, and memory (D) is not a copy of the design. *Domain 4: Workflow Design and Integration. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
+**12. B.** Design does not keep old versions yet, so save a PDF before a big change; to go back, you redo the changes. You can also tell Claude "Save what we have and try a completely different approach", and it saves the current design and says where. A (version history) is wrong, a comment (C) saves nothing of the layout, and memory (D) is not a copy of the design. *Domain 4: Workflow Design and Integration. Read:* [Design](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/design/)
 
 **13. C.** A whiteboard is for thinking before the final answer is known: grouping ideas, ordering steps and drawing dependencies. When the plan is clear, turn the board into a doc or a deck. Slides (A) and a design (D) present an answer not yet reached, and a sheet (B) handles figures, not the options' shape. *Domain 3: Capability, Model, and Context Selection. Read:* [Whiteboard](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/whiteboard/)
 
@@ -346,7 +368,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] Optional: `work/chatgpt/` with ChatGPT's files
 - [ ] `work/my-checks.md` with your three hand-worked totals and the result of every check
 - [ ] **Checked:** the grand total and three ages worked out by you, and the same figures in all three deliverables
-- [ ] `NOTES.md`: the name of each artifact, and one line for each of the four ways you improved the memo
+- [ ] `NOTES.md`: the name of each artifact, one line for each of the four ways you improved the memo, and one line for each of the three ways you changed the slides
 - [ ] `NOTES.md`: how the apps compared (if you did the optional ChatGPT part), and where each kept its work
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] Optional: `work/dashboard-note.md`
