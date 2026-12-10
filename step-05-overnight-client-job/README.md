@@ -82,7 +82,7 @@ Constraints: draft only; send nothing and contact nobody. Use only those files. 
 Show me the brief before you save it.
 ```
 
-Read it and correct anything that's unclear. Someone who has never seen this thread must be able to do the job from the brief alone, because the brief is the whole instruction of the overnight task: in instruction 5, the task is told to read this file and nothing else.
+Read it and correct anything that's unclear. Someone who has never seen this thread must be able to do the job from the brief alone, because the brief is the whole instruction of the overnight task: in instruction 5, the task is told to read this file and nothing else. If the brief says never to commit or push, take that line out: it is a rule for this project, and a cloud run can save its work only by committing to its own branch.
 
 **3. Set up your cloud project (once).** *Cloud run only.* Your `learn-ai-at-work` project works on the folder on your computer, so its work stops when your computer sleeps. For a job that runs overnight you make a second project that works on your fork on GitHub. Its threads run in the cloud, on the borrowed desks you met in [Step 03: Behind the Screen](../step-03-behind-the-screen/README.md). You set it up once and use it again in later steps. It needs a Claude Pro plan or higher.
 

@@ -102,13 +102,17 @@ For each job: the trigger, the inputs (the brief, the KSoR concepts, and the cas
 
 </details>
 
-**4. Write each job's checks first, and push them.** Add a short review contract to the end of each job sheet (what is checked, evidence, success, what stops it). Then, in GitHub Desktop:
+**4. Write each job's checks first, and push them.** Add a short review contract to the end of each job sheet (what is checked, evidence, success, what stops it).
+
+*Cloud run only.* Before you commit, read everything the runs will read: both job sheets, and the brief and the Authority Envelope you copied in. Earlier prompts ended with "never commit or push", and that line may have found its way into any of them. If one says the worker never commits or pushes, change it to say the worker commits only to its own branch and never pushes to `main`, because a cloud run can save its work no other way.
+
+Then, in GitHub Desktop:
 
 1. Commit the two job sheets and the case file on their own, with the summary `step-21: job sheets and checks, before the runs`.
 2. Commit everything else you have made so far in this step, with the summary `step-21: documents the runs read`.
 3. *Cloud run only.* Click **Push origin**.
 
-Both runs happen in your cloud project, which reads your fork on GitHub, not your folder. So everything a job sheet names as an input (the brief, the KSoR, the Authority Envelope, the case file) must be on your fork before a run starts. Read both job sheets once more first: if either says the worker never commits or pushes, change it to say the worker commits only to its own branch, because a cloud run can save its work no other way.
+Both runs happen in your cloud project, which reads your fork on GitHub, not your folder. So everything a job sheet names as an input (the brief, the KSoR, the Authority Envelope, the case file) must be on your fork before a run starts.
 
 **5. Set up and run the Monday report.** *Cloud run only: on the free route, run the job by hand and review it against its checks.* This job belongs in your cloud project, `learn-ai-at-work-cloud`, which you set up in [step 5](../step-05-overnight-client-job/README.md): there it runs at 7:00 on Monday whether your computer is on or off. Read [9.5](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/both-ai-vendors/), then write a prompt for the cloud project's main chat that asks for a scheduled task. Start your request the way step 5's prompt starts, so that the task is created inside the project. Your prompt works if the task shows in the cloud project (click the **+** icon and select **Scheduled**) as running every Monday at 7:00, its instruction sends the run to `work/jobs/monday-report.md` before anything else and names the as-of date, the result lands in `work/runs/monday-report/`, and the run saves its work on a new branch and leaves `main` alone.
 
