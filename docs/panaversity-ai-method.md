@@ -41,7 +41,7 @@ One idea sits under all five steps: **AI does most of the work, and a person dec
 You don't need every part of the method on day one. In [Step 00](../step-00-readiness-check/README.md) and step 1, do just this:
 
 1. Read Copperleaf's ask and say in one sentence what "done" means.
-2. Fork and clone the repo, and add the folder and your fork to a Claude project that is told never to commit or push.
+2. Fork and clone the repo, and link the folder to a Claude project that is told never to commit or push.
 3. In one thread, paste the step's prompt: it is your brief.
 4. Check the result yourself, as the step's **Check it** section shows.
 5. Read the changes in GitHub Desktop, then commit, tag and push them yourself.
