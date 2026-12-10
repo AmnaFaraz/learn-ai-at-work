@@ -136,7 +136,7 @@ Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon 
 > 🕒 **Where a project task runs.**
 >
 > - **On your computer, for now.** Your project works on the folder linked from your computer, so the task runs there. It runs only while your computer is on and awake and the Claude desktop app is open.
-> - **In the cloud, from step 5.** A project task can also run while your computer is off. For that, the project needs a cloud environment, which you set up in step 5.
+> - **In the cloud, from step 5.** A project task can also run while your computer is off. For that you make a second project, which works on your GitHub fork in the cloud. You set it up in step 5.
 > - **Keep it a project task.** The thread may offer instead to create a scheduled task on your computer, using the desktop app. Say no, and ask again for a project task. A task made that way is a *local task*: it is created outside your project, so its runs don't use your project instructions.
 > - **The result is in your folder.** The run saves `step-03-behind-the-screen/work/reminder-list-run-1.md` in your local folder, so it appears in GitHub Desktop's **Changes** like any other file.
 

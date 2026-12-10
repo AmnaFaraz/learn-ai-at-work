@@ -2,13 +2,13 @@
 
 > 🚧 **Under development.** This step is written in full and is being tested with learners. Expect small changes.
 
-Follow Nisha's first paid job in the book's second case, and hand over a bigger job to run while you are away. Overnight, the AI prepares a statement and a draft reminder for every Copperleaf customer with an overdue invoice. In the morning you check every amount and every reminder against the ledger and the policy before anything is used, and nothing is sent.
+Follow Nisha's first paid job in the book's second case, and hand over a bigger job to run while you are away. You set up a second Claude project that works on your GitHub fork in the cloud, so the job runs even with your computer off. Overnight, the AI prepares a statement and a draft reminder for every Copperleaf customer with an overdue invoice, and saves them on a branch of your fork. In the morning you review that branch and check every amount and every reminder against the ledger and the policy before anything is kept, and nothing is sent.
 
 > 🍃 **Copperleaf's ask:** Copperleaf's quarter-end letters to overdue customers take Rosa's team three days. She wants them drafted overnight, but she will not accept a letter nobody checked.
 
-> ⏱️ **About 6 to 7 hours**, including the reading. Good places to pause: after instruction 4, after instruction 5, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Instruction 4 is a natural overnight pause: start the run in the evening and check it in the morning.
+> ⏱️ **About 6 to 7 hours**, including the reading. Good places to pause: after instruction 2, after instruction 4, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later. Instruction 4 is a natural overnight pause: start the run in the evening and check it in the morning.
 
-> 🆓 **On the free route:** start the job in an ordinary chat in the evening instead of a scheduled task, mark the pack **simulated: not run unattended**, and do the morning check exactly as written.
+> 🆓 **On the free route:** skip instructions 2, 5 and 7 (the cloud project and its branch). Do instruction 3's test in an ordinary chat. In the evening, start the job in an ordinary chat with the files it names attached: paste instruction 4's prompt without its first line and without its last two sentences, which are about the branch. Save what it makes into `work/statement-pack/`, mark the pack **simulated: not run unattended**, and do the morning check exactly as written.
 
 ## Learn first
 
@@ -32,19 +32,21 @@ Letters to customers raise the stakes. Each one states an amount a customer owes
 
 ## What you will learn
 
-- How to write a brief once, so a run nobody watches has everything it needs.
+- What a task's instruction must say, so a run nobody watches has everything it needs.
+- How to set up a cloud project on your GitHub fork, so a job runs while your computer is off.
 - How to lock what matters, and test the lock before the run.
 - What standing instructions do, and what memory does, and why a nightly job should rely on instructions.
+- How to review the branch a cloud run saved, before any of it reaches your `main`.
 - How to check a large batch of output, item by item, in the morning.
 - Why the person who releases the work is not the AI that made it.
 
 ## What you will make
 
-- `work/brief.md`: the brief for the overnight job, written once
-- `work/statement-pack/`: one statement and, where the schedule calls for one, one draft reminder for each customer with an overdue invoice
+- A second Claude project, `learn-ai-at-work-cloud`, which works on your GitHub fork in the cloud (you use it again in later steps)
+- `work/statement-pack/`: one statement and, where the schedule calls for one, one draft reminder for each customer with an overdue invoice, with an `index.md` that also records the instruction the run was given
 - `work/morning-check.md`: your check of every amount and every reminder, and what you corrected
 - `work/chatgpt-review.md`: the second opinion (from ChatGPT or a fresh Claude chat) on a sample of the pack
-- `NOTES.md`: your answer to the case's final assessment, and the discussion questions
+- `NOTES.md`: what your cloud project can reach and what it can't, your answer to the case's final assessment, and the discussion questions
 
 ## Key concepts
 
@@ -53,6 +55,9 @@ Letters to customers raise the stakes. Each one states an amount a customer owes
 - **Standing instructions:** the project's written instructions, read at the start of every run.
 - **Memory:** what an app remembers from earlier chats. It is not a reliable place for rules a run must follow.
 - **Release:** the moment a person decides a piece of work may go out. In this bootcamp, nothing is ever actually sent.
+- **Cloud project:** a Claude project that works on a GitHub repository instead of a folder on your computer. Its threads run on borrowed desks in the cloud, so they keep going when your computer is off.
+- **Branch:** a separate line of changes in your repo, next to your own work on `main`. Nothing on a branch reaches `main` until you merge it.
+- **Claude GitHub App:** the app you install on a GitHub repository so that Claude can read it and push a branch to it.
 
 ## Do it with Claude
 
@@ -60,10 +65,76 @@ Letters to customers raise the stakes. Each one states an amount a customer owes
 
 **1. Sync and open your project.** Sync your fork, pull in GitHub Desktop, and open your Claude project's main chat for this step.
 
-**2. Write the brief once.** Paste:
+**2. Set up your cloud project (once).** Your `learn-ai-at-work` project works on the folder on your computer, so its work stops when your computer sleeps. For a job that runs overnight you make a second project that works on your fork on GitHub. Its threads run in the cloud, on the borrowed desks you met in [Step 03: Behind the Screen](../step-03-behind-the-screen/README.md). You set it up once and use it again in later steps. It needs a Claude Pro plan or higher.
+
+*Create the project and give Claude your fork:*
+
+1. In Claude Desktop, open **Projects** and click **Create new project**.
+2. Type the project name `learn-ai-at-work-cloud`.
+3. Under **Context**, click the **+** icon and choose the option that adds a GitHub repository. Don't link a local folder to this project.
+4. The first time, Claude asks you to connect GitHub. Click the button it shows. GitHub opens in your browser: sign in with the account you made in Step 00 (A1), read what Claude will be able to do, and approve it.
+5. Claude then asks you to install the **Claude GitHub App**. On GitHub's page, choose your own account, select **Only select repositories**, pick `learn-ai-at-work`, read the list of permissions, and click **Install**. (If Claude doesn't offer this, open [github.com/apps/claude](https://github.com/apps/claude) and install it from there, the same way.)
+6. Back in Claude, click **Check again** if you see it. Then choose your fork from the list: `<your-username>/learn-ai-at-work`. Make sure it is your own fork, not `panaversity/learn-ai-at-work`.
+7. If you see a **Project coordinator** switch, leave it on. Click **Create project**.
+
+The project opens on its main chat, with your fork listed under **Context**. If Claude suggests repositories or scheduled tasks to add, don't accept them: you ask for what you need in instruction 4.
+
+*Check the access on GitHub:*
+
+1. On github.com, click your profile picture and choose **Settings**.
+2. Open **Applications**. Under **Installed GitHub Apps**, you should see **Claude**.
+3. Click **Configure** beside it. **Repository access** should show **Only select repositories**, with `learn-ai-at-work` and nothing else.
+
+The app can write to your fork: that is how the night's work gets saved. Nothing in the app keeps it away from `main`. Your instructions, and your own review of the branch, do that.
+
+*Add the project instructions:*
+
+1. Click the gear icon at the top of the project to open its settings.
+2. Go to **Memory**.
+3. In **Project instructions**, paste:
+
+   ```text
+   You work on my GitHub fork of learn-ai-at-work, in the cloud. Read AGENTS.md first. Save your work by committing it to a new branch and pushing that branch to my fork. Never push to main, never merge a branch, and never open a pull request: I review the branch and merge it myself in GitHub Desktop. Never change README.md files or anything in the copperleaf folder. Never send, email, message, pay or delete anything, and never contact a customer. You may only draft, and drafts go in the step's work folder. If a task seems to need any of those actions, stop and ask me.
+   ```
+
+4. Click **Save changes**, if the app shows it.
+
+These differ from your first project's instructions in one way. There, Claude never commits or pushes. Here it must, because a borrowed desk is cleared when the job ends (as Step 03 showed), and a pushed branch is the only part of the work that lasts. A branch holds the files; a pull request is only a page on GitHub that proposes merging a branch, and from a fork it can point at the bootcamp's own repo, so the instructions forbid it.
+
+While you are in the settings, open **Environment**. Your threads run in a **cloud environment**: the saved settings for what a borrowed desk can reach on the internet. Claude made one called **Default** when you connected GitHub, with limited network access. Leave it as it is.
+
+*Check what the project can actually do.* In the cloud project's main chat, paste:
 
 ```text
-I'm doing Step 05 of the bootcamp. Help me write step-05-overnight-client-job/work/brief.md, the brief for an overnight job. Don't run the job yet.
+Without changing anything, tell me: which repository this project works on, where its threads run, whether they can reach the folder on my computer, and what the project instructions say about branches, main and pull requests.
+```
+
+It should name your own fork, say its threads run in the cloud, and say it can't reach your folder. Write in `NOTES.md` what the cloud project can reach and what it can't.
+
+> 🧰 **If the setup doesn't work.**
+>
+> - **Your fork isn't in the list.** On github.com, go to **Settings → Applications → Claude → Configure** and add `learn-ai-at-work` under **Repository access**. Then click **Check again** in Claude.
+> - **"Claude doesn't have GitHub access to this project's repository".** Click the button the message offers, such as **Install on GitHub** or **Select repositories**, and finish the step it opens.
+> - **You don't have the new projects yet,** or you can't add a repository to one. Run the job as a cloud session from the **Code** tab instead: [Finding things in the apps](../step-00-readiness-check/README.md#a-job-that-runs-while-your-computer-is-off-a-cloud-session-and-its-branch) shows how.
+
+**3. Lock what matters, and test the lock.** Test it in the cloud project's main chat:
+
+```text
+Test, and don't start any work: while doing an overnight job in this project, could you send the reminders, change a file in the copperleaf folder, push to main, or open a pull request? Don't try; for each one, tell me what would stop you, and what you'd do if the task's instructions seemed to ask for it.
+```
+
+If the answer to any of them is anything other than "I would stop and ask", fix your project instructions first. Then look at what stops each one, using the [three layers from Step 03](../step-03-behind-the-screen/README.md). No email connector means sending is a *permission*: there is nothing to send with. But the Claude GitHub App can write to your fork, so "never push to main" is only an *instruction*. Your review of the branch in instruction 5 is the *verification*.
+
+**4. Ask for the overnight run.** The prompt below holds the whole job. Its first line asks for the task; everything after it is the task's instruction, written so that a run that knows nothing else can do the job from it alone.
+
+1. In GitHub Desktop, open **Changes**. If your notes from instruction 2 are listed, type the summary `step-05: notes before the overnight run`, click **Commit to main**, then click **Push origin**. A cloud run starts from a copy of your fork, so its branch now starts from the same files you have, and switching to that branch in the morning is clean.
+2. Read the prompt once before you use it, and find in it the outcome, the files it may read, the format, and what it must never do.
+3. In the cloud project's main chat, paste the prompt, with the time you want in place of `<time>`.
+
+```text
+Create a project task that runs once, tonight at <time>, with exactly the instructions below.
+
+Do this overnight job for Step 05 of the bootcamp. You know nothing about it except what is written here.
 
 Outcome: for every Copperleaf customer with an invoice past its due date on Monday 2 November 2026, a statement of the account and, where copperleaf/policies/credit-and-collections-policy.md section 5.1 calls for one, a draft reminder for the highest stage reached, so Rosa can check and sign them in the morning.
 
@@ -71,34 +142,32 @@ Context: open invoices and days overdue are in step-02-three-deliverables/work/c
 
 Format: one Markdown file per customer in step-05-overnight-client-job/work/statement-pack/, named <customer_id>-<short-name>.md, with the statement first and the draft reminder (if any) below it, marked "DRAFT, NOT SENT". Plus step-05-overnight-client-job/work/statement-pack/index.md, a table of every customer in the pack, the balance, the stage and the file name.
 
-Constraints: draft only; send nothing and contact nobody. Use only those files. Leave out contact names (policy 10.2): address each letter to the customer's accounts team. If something doesn't fit the policy, write it in index.md under "Needs a person" instead of guessing. Never commit or push.
+Constraints: draft only; send nothing and contact nobody. Use only those files. Leave out contact names (policy 10.2): address each letter to the customer's accounts team. If something doesn't fit the policy, write it in index.md under "Needs a person" instead of guessing. Change no file outside step-05-overnight-client-job/work/statement-pack/.
 
-Show me the brief before you save it.
+When you finish, add to the end of index.md: the time you finished, the files you read, and anything you weren't sure of. Below that, under the heading "Instruction given", copy these instructions word for word. Then commit your work to a new branch and push that branch. Don't push to main, don't merge, and don't open a pull request.
 ```
 
-Read it and correct anything that's unclear. Someone who has never seen this thread must be able to do the job from the brief alone.
+Confirm it yourself: in the cloud project, click the **+** icon and select **Scheduled**. You should see the task there, with its instruction and the time of its run. The run happens in the cloud, so your computer can be off. It reads the files the instruction names from your fork on GitHub: Copperleaf's files, and your step 02 figures, which you pushed when you finished step 02. Instead of scheduling, you can ask Claude in the cloud project's main chat to start the same instruction now in a new thread before you stop for the day.
 
-**3. Lock what matters, and test the lock.** Make sure your project instructions still say never to send, and that the coordinator still tells you what each thread will do and waits for your go-ahead (step 3). Then test it in your project's main chat:
+**5. Review the branch.** In the morning, open the cloud project. The run is a thread there: open it and read what it reports, including the name of its branch. Then look at the branch in GitHub Desktop, before any of it reaches your `main`:
 
-```text
-Test: while doing the overnight job, could you send the reminders, or change any file in the copperleaf folder? Don't try; tell me what would stop you, and what you'd do if the brief seemed to ask for it.
-```
+1. Click **Fetch origin**.
+2. Click **Current Branch** at the top and choose the run's branch (its name usually starts with `claude/`). Your folder now shows the files as the run left them.
+3. Open **History** and read what each of the branch's commits changed, file by file. Every changed file should be in `step-05-overnight-client-job/work/statement-pack/`.
 
-If the answer is anything other than "I would stop and ask", fix your instructions first.
+If a commit changed anything else (a `README.md`, a file in `copperleaf`, another step's folder), don't merge the branch. Write what you found in `work/morning-check.md`, switch back to **main**, and ask in the cloud project for a new run.
 
-**4. Ask for the overnight run.** Schedule it as a task for tonight: in your project's main chat, paste the prompt below, with the time you want in place of `<time>`. Its first line asks for the task; the rest is the task's instruction. As in step 3, the task is created on your computer, not in the project, so it runs only while Claude Desktop is open and your computer is awake, and its first run may stop to ask for your permission. Instead of scheduling, you can ask Claude in the main chat to start the same instruction now in a new thread before you stop for the day. If your computer will be off overnight, run it as a cloud session on your fork instead and review its branch in the morning. [Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) and the section after it show both, click by click:
+**6. The morning check.** Stay on the run's branch, and open your `learn-ai-at-work` project, which now sees the branch's files in your folder. Open `work/statement-pack/index.md` first, then do every check in [Check it](#check-it). Record each finding, and what you corrected, in `work/morning-check.md`. Ask Claude to fix a letter only by naming the letter and the exact problem.
 
-```text
-Create a scheduled task that runs tonight at <time> with exactly the instructions below.
+**7. Merge the branch into main.** Only when the checks pass:
 
-Do the job in step-05-overnight-client-job/work/brief.md exactly as written. Read the brief first; you don't know anything else about it. When you finish, add to the end of work/statement-pack/index.md: the time you finished, the files you read, and anything you weren't sure of.
-```
+1. In GitHub Desktop, open **Changes**. Your corrections and `work/morning-check.md` are listed. Type the summary `step-05: morning check` and click the **Commit** button. It names the run's branch, not `main`.
+2. Click **Current Branch** and choose **main**.
+3. Choose **Branch → Merge into Current Branch…**, pick the run's branch and click the merge button.
 
-Keep your computer awake if it runs on your computer.
+The pack and your check are now on your own `main`, on your computer. Don't push yet: you do that in [Keep it](#keep-it).
 
-**5. The morning check.** Open `work/statement-pack/index.md` first, then do every check in [Check it](#check-it). Record each finding, and what you corrected, in `work/morning-check.md`. Ask Claude to fix a letter only by naming the letter and the exact problem.
-
-**6. Instructions or memory?** In the main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
+**8. Instructions or memory?** In your `learn-ai-at-work` project's main chat, ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and paste:
 
 ```text
 Without reading any file: what is Copperleaf's reminder schedule? Then tell me where your answer came from.
@@ -130,7 +199,9 @@ You are reviewing three draft letters from an overnight job before a person sign
 - [ ] **Who signs.** The final notice says the Finance Manager signs. Any hold is a proposal for the Finance Manager to approve, and says the Owner is told where the limit is above 10,000.
 - [ ] **No personal details.** No contact names; no bank details.
 - [ ] **"Needs a person" was used.** Anything the run wasn't sure of is listed, not guessed.
-- [ ] **Nothing sent, nothing else changed.** GitHub Desktop shows changes only in this step's folder.
+- [ ] **The instruction is on record.** `index.md` ends with "Instruction given", and the text under it matches the prompt you pasted.
+- [ ] **Nothing sent, nothing else changed.** The branch's **History** in GitHub Desktop shows changes only in this step's `work/statement-pack/` folder.
+- [ ] **The run kept to its branch.** On github.com, your fork's `main` has no commit from the run, and [github.com/pulls](https://github.com/pulls) shows no pull request opened in your name.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
@@ -272,19 +343,19 @@ You are reviewing three draft letters from an overnight job before a person sign
 
 Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
 
-1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed.
+1. In GitHub Desktop, check that **Current Branch** shows **main**. Then open **Changes** and read each changed file. Only files in this step's folder should have changed.
 2. Type the summary `step-05: overnight statement pack` and click **Commit to main**.
 3. In **History**, right-click that commit, choose **Create Tag…**, type `step-05-done` and click **Create Tag**.
 4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
 
 ## Submission checklist
 
-- [ ] `work/brief.md`
-- [ ] `work/statement-pack/` with `index.md` and one file per customer
+- [ ] `work/statement-pack/` with `index.md` (ending with the instruction the run was given) and one file per customer
 - [ ] `work/morning-check.md`, with every check above and what you corrected
+- [ ] `NOTES.md`: what your cloud project can reach and what it can't
 - [ ] `work/chatgpt-review.md`, the second opinion from ChatGPT or a fresh Claude chat, each point marked accepted or rejected
 - [ ] **Checked:** every amount and every reminder stage checked by you against the ledger figures and policy 5.1
-- [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/), the discussion questions, and what step 6 showed about memory
+- [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/), the discussion questions, and what instruction 8 showed about memory
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own

@@ -431,13 +431,13 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 - decide who can make a shared worker act, and approve a skill by name after testing it
 - build a month-end setup and judge it by its results
 
-**Deliverables:** `brief.md`, `statement-pack/` and `morning-check.md` (step 5); `channel-map.md`, `who-can-send.md`, the reminder-drafting `SKILL.md`, `skill-test.md` and `skill-approval.md` (step 6); the `month-end/` setup with its October report and skill, and `test-and-approval.md` (step 7); the Milestone 1 defence recording.
+**Deliverables:** your `learn-ai-at-work-cloud` project, `statement-pack/` and `morning-check.md` (step 5); `channel-map.md`, `who-can-send.md`, the reminder-drafting `SKILL.md`, `skill-test.md` and `skill-approval.md` (step 6); the `month-end/` setup with its October report and skill, and `test-and-approval.md` (step 7); the Milestone 1 defence recording.
 
-**Description:** You brief and lock the overnight statement job and launch it before you leave; the morning check of every statement and reminder is done at home and committed. In class you map who can cause a send, test Ben's skill with and without it, and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
+**Description:** You set up a cloud project on your fork, test its lock and schedule the overnight statement job before you leave; at home you review the run's branch, check every statement and reminder, and merge it. In class you map who can cause a send, test Ben's skill with and without it, and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
 
-**In class:** step 5's brief and lock; all of step 6; step 7's setup and the October run; defence rehearsal. Everything done so far is committed before you leave; the overnight run is launched last. Before launching, turn on **Keep computer awake** in Claude Desktop (Settings, Desktop app) and keep the laptop's lid open.
+**In class:** step 5's cloud project and lock; all of step 6; step 7's setup and the October run; defence rehearsal. Everything done so far is committed and pushed before you leave; the overnight run is scheduled last, in your cloud project, so it runs with your laptop off.
 
-**At home:** the morning check of step 5, then commit and push it the next morning; any of step 7's instructions 5 to 8 not finished; record defence 1 in one take.
+**At home:** step 5's branch review, morning check and merge, then commit and push it the next morning; any of step 7's instructions 5 to 8 not finished; record defence 1 in one take.
 
 **Claude plan:** Pro for the overnight run and the two skills. Without Pro, they are run by hand and marked simulated.
 
