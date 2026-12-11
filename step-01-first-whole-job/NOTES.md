@@ -1,9 +1,11 @@
-# Step 01 notes
+# Step 03 notes
 
 ## Model I chose
-Sonnet 5.5. I chose it because it uses fewer tokens than Opus 5.5,
-I don't have a paid subscription and it is the default model.
-I did the whole job in Claude.
+The README's safe default is Opus 5.5 but I am on the free route and used Sonnet 5.5, the default model on my plan. It also uses fewer tokens.
+I did the whole job in Claude and skipped the optional ChatGPT part.
+
+## Coordinator
+Coordinator stand-in (free route, classic project).
 
 ## What Rosa would still need to check every Monday
 - The row count: every payment in the payments file appears once in
@@ -25,12 +27,13 @@ I did the whole job in Claude.
 ## Hours
 About 3 hours.
 
+## Copperleaf case questions
+I answered the fourteen case questions on my own. Score: 14 out of 14.
+
 ## Check yourself
-I did the Check yourself round on my own, without AI help.
+I did the Check yourself round on my own without AI help.
 Overall: 8 out of 10 (80 percent).
-The results page did not show a percentage for each domain. It listed
-one domain for the questions I missed: Responsible Use, Data
-Protection, and Governance.
+The domain for the questions I missed: Responsible Use, Data Protection and Governance.
 I will re-read the two pages my missed questions pointed to:
 - The two apps side by side
 - What stays your responsibility
